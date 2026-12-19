@@ -1,14 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-19 23:44:02
+# UPDATED: 2026-12-20 07:48:51
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37112
-# DOMAIN-KEYWORD: 65
+# DOMAIN-SUFFIX: 37111
+# DOMAIN-KEYWORD: 64
 # DOMAIN-WILDCARD: 3
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
 # ADDED: 1
-# TOTAL: 37204 (自定义:120条 + greatfire:35697条 + gfwlist:1373条 + telegram:14条)
+# REMOVED: 3
+# TOTAL: 37202 (自定义:118条 + greatfire:35697条 + gfwlist:1373条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -3104,7 +3105,6 @@
 .auzonet.com
 .avenues.org
 .avhd101.com
-.avjiali.com
 .avninga.com
 .avyahoo.com
 .azattyk.org
@@ -37123,7 +37123,7 @@
 .zerotolerancefilms.com
 .zoobestialitymovies.com
 DOMAIN-KEYWORD,1e100
-DOMAIN-KEYWORD,avtb
+DOMAIN-KEYWORD,av
 DOMAIN-KEYWORD,abema
 DOMAIN-KEYWORD,adapty
 DOMAIN-KEYWORD,applovin
@@ -37152,7 +37152,6 @@ DOMAIN-KEYWORD,getspring
 DOMAIN-KEYWORD,hardwarezone
 DOMAIN-KEYWORD,ipinfo
 DOMAIN-KEYWORD,instagram
-DOMAIN-KEYWORD,javhd
 DOMAIN-KEYWORD,kelee
 DOMAIN-KEYWORD,kruvgate
 DOMAIN-KEYWORD,loon
