@@ -1,12 +1,14 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-19 23:44:02
+# UPDATED: 2026-12-20 07:48:51
 # REPO: https://github.com/y20z/y
 # DOMAIN: 32
-# DOMAIN-SUFFIX: 6879
+# DOMAIN-SUFFIX: 6880
 # DOMAIN-KEYWORD: 39
 # IP-CIDR: 16
 # IP-CIDR6: 6
-# TOTAL: 6972 (自定义:86条 + v2fly:6313条 + acl4ssr:173条 + blackmatrix7:400条)
+# ADDED: 3
+# REMOVED: 2
+# TOTAL: 6973 (自定义:87条 + v2fly:6313条 + acl4ssr:173条 + blackmatrix7:400条)
 
 api.blipsandchitz.me
 analytics.strava.com
@@ -4920,6 +4922,7 @@ xtratime.qcomgeo2.com
 .ruguoapp.com
 .runsheng.com
 .ruubypay.com
+.resolver.arpa
 .readnovel.com
 .realmebbs.com
 .renrendoc.com
@@ -6974,8 +6977,8 @@ IP-CIDR,198.183.17.0/24
 IP-CIDR,204.141.218.0/24
 IP-CIDR,205.180.175.0/24
 IP-CIDR,221.226.128.146/32
-IP-CIDR6,2620:149:af1::10/128
-IP-CIDR6,2620:149:af6::10/128
+IP-CIDR6,2403:300::/32
+IP-CIDR6,2620:149::/32
 IP-CIDR6,2a0b:b580::/48
 IP-CIDR6,2a0b:b581::/48
 IP-CIDR6,2a0b:b582::/48
