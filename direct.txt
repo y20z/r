@@ -1,14 +1,13 @@
 # NAME: direct.txt
-# UPDATED: 2026-12-20 07:48:51
+# UPDATED: 2026-12-20 12:21:14
 # REPO: https://github.com/y20z/y
 # DOMAIN: 32
-# DOMAIN-SUFFIX: 6880
+# DOMAIN-SUFFIX: 6882
 # DOMAIN-KEYWORD: 39
 # IP-CIDR: 16
 # IP-CIDR6: 6
-# ADDED: 3
-# REMOVED: 2
-# TOTAL: 6973 (自定义:87条 + v2fly:6313条 + acl4ssr:173条 + blackmatrix7:400条)
+# ADDED: 2
+# TOTAL: 6975 (自定义:87条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
 
 DOMAIN,api.blipsandchitz.me
 DOMAIN,analytics.strava.com
@@ -5115,6 +5114,7 @@ DOMAIN-SUFFIX,sseinfo.com
 DOMAIN-SUFFIX,ssports.com
 DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stointl.com
 DOMAIN-SUFFIX,sun0769.com
 DOMAIN-SUFFIX,sursung.com
@@ -5786,6 +5786,7 @@ DOMAIN-SUFFIX,ulikecam.com
 DOMAIN-SUFFIX,unicloud.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpay.net
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,urselect.com
 DOMAIN-SUFFIX,uxengine.net
 DOMAIN-SUFFIX,ucnaming.info
