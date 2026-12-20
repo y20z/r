@@ -1,14 +1,15 @@
 # NAME: proxy.txt
-# UPDATED: 2026-12-20 12:21:14
+# UPDATED: 2026-12-21 02:07:30
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37112
+# DOMAIN-SUFFIX: 37135
 # DOMAIN-KEYWORD: 64
 # DOMAIN-WILDCARD: 3
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 1
-# TOTAL: 37203 (自定义:119条 + greatfire:35697条 + gfwlist:1373条 + telegram:14条)
+# ADDED: 42
+# REMOVED: 19
+# TOTAL: 37226 (自定义:120条 + greatfire:35721条 + gfwlist:1371条 + telegram:14条)
 
 DOMAIN-SUFFIX,4.gp
 DOMAIN-SUFFIX,7g.tv
@@ -487,7 +488,6 @@ DOMAIN-SUFFIX,33455.cc
 DOMAIN-SUFFIX,36717.pw
 DOMAIN-SUFFIX,40088.cc
 DOMAIN-SUFFIX,43626.cn
-DOMAIN-SUFFIX,50508.cc
 DOMAIN-SUFFIX,54647.io
 DOMAIN-SUFFIX,75230.cn
 DOMAIN-SUFFIX,84000.co
@@ -720,7 +720,6 @@ DOMAIN-SUFFIX,299hk.com
 DOMAIN-SUFFIX,301hk.com
 DOMAIN-SUFFIX,315lz.com
 DOMAIN-SUFFIX,316ff.net
-DOMAIN-SUFFIX,316zz.net
 DOMAIN-SUFFIX,322zb.com
 DOMAIN-SUFFIX,327hk.com
 DOMAIN-SUFFIX,333tv.com
@@ -965,6 +964,7 @@ DOMAIN-SUFFIX,8tvnews.my
 DOMAIN-SUFFIX,9cache.com
 DOMAIN-SUFFIX,9fabet.com
 DOMAIN-SUFFIX,9marks.org
+DOMAIN-SUFFIX,9zipai.net
 DOMAIN-SUFFIX,9hentai.to
 DOMAIN-SUFFIX,9videos.tv
 DOMAIN-SUFFIX,9xbuddy.in
@@ -1237,6 +1237,7 @@ DOMAIN-SUFFIX,100061.xyz
 DOMAIN-SUFFIX,100063.xyz
 DOMAIN-SUFFIX,102604.icu
 DOMAIN-SUFFIX,106666.com
+DOMAIN-SUFFIX,110070.com
 DOMAIN-SUFFIX,110495.xyz
 DOMAIN-SUFFIX,110988.xyz
 DOMAIN-SUFFIX,112114.xyz
@@ -1251,6 +1252,7 @@ DOMAIN-SUFFIX,139995.com
 DOMAIN-SUFFIX,141545.com
 DOMAIN-SUFFIX,154698.xyz
 DOMAIN-SUFFIX,164448.com
+DOMAIN-SUFFIX,168749.com
 DOMAIN-SUFFIX,170809.xyz
 DOMAIN-SUFFIX,173128.com
 DOMAIN-SUFFIX,175692.xyz
@@ -1689,6 +1691,7 @@ DOMAIN-SUFFIX,2220066.com
 DOMAIN-SUFFIX,2234234.com
 DOMAIN-SUFFIX,2333666.xyz
 DOMAIN-SUFFIX,2666650.com
+DOMAIN-SUFFIX,2680298.com
 DOMAIN-SUFFIX,2800555.com
 DOMAIN-SUFFIX,2888166.com
 DOMAIN-SUFFIX,3001003.com
@@ -1730,7 +1733,6 @@ DOMAIN-SUFFIX,9797999.xyz
 DOMAIN-SUFFIX,9900683.com
 DOMAIN-SUFFIX,9977977.com
 DOMAIN-SUFFIX,9988333.com
-DOMAIN-SUFFIX,0d000721.gay
 DOMAIN-SUFFIX,0youtube.com
 DOMAIN-SUFFIX,1bigclub.com
 DOMAIN-SUFFIX,1k2k3k4k.com
@@ -2390,6 +2392,7 @@ DOMAIN-SUFFIX,aruba.it
 DOMAIN-SUFFIX,arzon.jp
 DOMAIN-SUFFIX,aster.it
 DOMAIN-SUFFIX,atinn.jp
+DOMAIN-SUFFIX,atlas.cz
 DOMAIN-SUFFIX,atoma.be
 DOMAIN-SUFFIX,au-st.in
 DOMAIN-SUFFIX,av369.in
@@ -2453,6 +2456,7 @@ DOMAIN-SUFFIX,acg18.org
 DOMAIN-SUFFIX,acgdr.com
 DOMAIN-SUFFIX,acggw.org
 DOMAIN-SUFFIX,acgkj.com
+DOMAIN-SUFFIX,acgll.xyz
 DOMAIN-SUFFIX,adcex.com
 DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,adobe.com
@@ -3792,6 +3796,7 @@ DOMAIN-SUFFIX,agenzianova.com
 DOMAIN-SUFFIX,agoogleaday.com
 DOMAIN-SUFFIX,ahri-hentai.com
 DOMAIN-SUFFIX,airgundepot.com
+DOMAIN-SUFFIX,airitibooks.com
 DOMAIN-SUFFIX,airnavradar.com
 DOMAIN-SUFFIX,airpornsite.com
 DOMAIN-SUFFIX,alexistexas.com
@@ -4316,6 +4321,7 @@ DOMAIN-SUFFIX,bmw.de
 DOMAIN-SUFFIX,bnn.co
 DOMAIN-SUFFIX,brb.io
 DOMAIN-SUFFIX,bsn.ie
+DOMAIN-SUFFIX,bt4.cc
 DOMAIN-SUFFIX,btb.io
 DOMAIN-SUFFIX,btc.id
 DOMAIN-SUFFIX,bvr.de
@@ -5364,6 +5370,7 @@ DOMAIN-SUFFIX,betapack.com
 DOMAIN-SUFFIX,betrally.com
 DOMAIN-SUFFIX,bettween.com
 DOMAIN-SUFFIX,betway98.com
+DOMAIN-SUFFIX,beywatch.com
 DOMAIN-SUFFIX,bgeneral.com
 DOMAIN-SUFFIX,bi-si888.xyz
 DOMAIN-SUFFIX,bi-si999.xyz
@@ -5506,6 +5513,7 @@ DOMAIN-SUFFIX,barnhorst.me
 DOMAIN-SUFFIX,bbmarkets.co
 DOMAIN-SUFFIX,beautiful.ai
 DOMAIN-SUFFIX,bestprice.gr
+DOMAIN-SUFFIX,bestprice.vn
 DOMAIN-SUFFIX,betternet.co
 DOMAIN-SUFFIX,bf-online.at
 DOMAIN-SUFFIX,biblechat.ai
@@ -5684,6 +5692,7 @@ DOMAIN-SUFFIX,bulletvpn.com
 DOMAIN-SUFFIX,bullguard.com
 DOMAIN-SUFFIX,bullogger.com
 DOMAIN-SUFFIX,bumingbai.net
+DOMAIN-SUFFIX,bunkakuma.fun
 DOMAIN-SUFFIX,bustyporn.com
 DOMAIN-SUFFIX,busymatch.com
 DOMAIN-SUFFIX,bway88725.com
@@ -5880,6 +5889,7 @@ DOMAIN-SUFFIX,bankrate.com.cn
 DOMAIN-SUFFIX,barenghi.com.ar
 DOMAIN-SUFFIX,bbcchina.com.cn
 DOMAIN-SUFFIX,beauty88.com.tw
+DOMAIN-SUFFIX,bemakoha.com.ar
 DOMAIN-SUFFIX,bestcert.com.br
 DOMAIN-SUFFIX,bigcloud.com.tw
 DOMAIN-SUFFIX,blogspot.com.ar
@@ -8713,6 +8723,7 @@ DOMAIN-SUFFIX,centalinesurveyors.com.hk
 DOMAIN-SUFFIX,cessnockadvertiser.com.au
 DOMAIN-SUFFIX,christianpersecution.info
 DOMAIN-SUFFIX,chaoyangacrobaticshow.com
+DOMAIN-SUFFIX,chinahumanrightswatch.com
 DOMAIN-SUFFIX,chineseperformingarts.net
 DOMAIN-SUFFIX,convertisseur-youtube.com
 DOMAIN-SUFFIX,corpaccountabilitylab.org
@@ -8953,6 +8964,7 @@ DOMAIN-SUFFIX,dec15.com
 DOMAIN-SUFFIX,dec17.com
 DOMAIN-SUFFIX,dec18.com
 DOMAIN-SUFFIX,dec19.com
+DOMAIN-SUFFIX,dec20.com
 DOMAIN-SUFFIX,deeps.net
 DOMAIN-SUFFIX,deggo.fyi
 DOMAIN-SUFFIX,delem.com
@@ -8962,6 +8974,7 @@ DOMAIN-SUFFIX,devpn.com
 DOMAIN-SUFFIX,dezgo.com
 DOMAIN-SUFFIX,df8ff.com
 DOMAIN-SUFFIX,dfh05.com
+DOMAIN-SUFFIX,dfjav.com
 DOMAIN-SUFFIX,dgy02.com
 DOMAIN-SUFFIX,dhvpn.com
 DOMAIN-SUFFIX,diddy.com
@@ -8995,7 +9008,6 @@ DOMAIN-SUFFIX,donga.com
 DOMAIN-SUFFIX,doom9.org
 DOMAIN-SUFFIX,doovi.com
 DOMAIN-SUFFIX,dopus.com
-DOMAIN-SUFFIX,dpdns.org
 DOMAIN-SUFFIX,dpool.top
 DOMAIN-SUFFIX,dporn.com
 DOMAIN-SUFFIX,drgan.net
@@ -9715,6 +9727,7 @@ DOMAIN-SUFFIX,december16.com
 DOMAIN-SUFFIX,december17.com
 DOMAIN-SUFFIX,december18.com
 DOMAIN-SUFFIX,december19.com
+DOMAIN-SUFFIX,december20.com
 DOMAIN-SUFFIX,definebabe.com
 DOMAIN-SUFFIX,deflowered.net
 DOMAIN-SUFFIX,derpibooru.org
@@ -9912,6 +9925,7 @@ DOMAIN-SUFFIX,desisexclips.com
 DOMAIN-SUFFIX,desixxxtube2.com
 DOMAIN-SUFFIX,devdiscourse.com
 DOMAIN-SUFFIX,dhakatribune.com
+DOMAIN-SUFFIX,dickexplorer.com
 DOMAIN-SUFFIX,digitalvajra.com
 DOMAIN-SUFFIX,directcpmfwr.com
 DOMAIN-SUFFIX,directcpmrev.com
@@ -10138,7 +10152,6 @@ DOMAIN-SUFFIX,developpement-durable.gouv.fr
 DOMAIN-SUFFIX,deutsche-wirtschafts-nachrichten.de
 DOMAIN-SUFFIX,eu.cc
 DOMAIN-SUFFIX,eu.ph
-DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,ed.gov
 DOMAIN-SUFFIX,ej.com
 DOMAIN-SUFFIX,eo.com
@@ -10174,6 +10187,7 @@ DOMAIN-SUFFIX,eu5.org
 DOMAIN-SUFFIX,exe.app
 DOMAIN-SUFFIX,exx.com
 DOMAIN-SUFFIX,e123.hk
+DOMAIN-SUFFIX,e2ee.im
 DOMAIN-SUFFIX,e8wp.cc
 DOMAIN-SUFFIX,econ.st
 DOMAIN-SUFFIX,edis.at
@@ -12078,6 +12092,7 @@ DOMAIN-SUFFIX,furtopia.org
 DOMAIN-SUFFIX,fuskator.com
 DOMAIN-SUFFIX,futuesop.com
 DOMAIN-SUFFIX,fuyin116.com
+DOMAIN-SUFFIX,fxcm-chn.com
 DOMAIN-SUFFIX,fxcm-zhs.com
 DOMAIN-SUFFIX,fxcmapac.com
 DOMAIN-SUFFIX,fxempire.com
@@ -13446,6 +13461,7 @@ DOMAIN-SUFFIX,glddns.com
 DOMAIN-SUFFIX,gleeze.com
 DOMAIN-SUFFIX,glytch.net
 DOMAIN-SUFFIX,gmgard.com
+DOMAIN-SUFFIX,go0g13.com
 DOMAIN-SUFFIX,go0g1e.com
 DOMAIN-SUFFIX,go0gl3.com
 DOMAIN-SUFFIX,go2win.vip
@@ -15380,7 +15396,6 @@ DOMAIN-SUFFIX,hongxiua.com
 DOMAIN-SUFFIX,hoo1luha.com
 DOMAIN-SUFFIX,hoodsite.com
 DOMAIN-SUFFIX,hoopgame.net
-DOMAIN-SUFFIX,hopetvph.com
 DOMAIN-SUFFIX,hornypot.com
 DOMAIN-SUFFIX,hostlove.com
 DOMAIN-SUFFIX,hotforex.com
@@ -15754,6 +15769,7 @@ DOMAIN-SUFFIX,hizb-jordan.org
 DOMAIN-SUFFIX,hk-magazine.com
 DOMAIN-SUFFIX,hkcourtnews.com
 DOMAIN-SUFFIX,hkpic-forum.com
+DOMAIN-SUFFIX,holyfuck-av.com
 DOMAIN-SUFFIX,homaertebat.com
 DOMAIN-SUFFIX,homecamgirl.com
 DOMAIN-SUFFIX,homepornbay.com
@@ -15867,6 +15883,7 @@ DOMAIN-SUFFIX,hornyjourney.com
 DOMAIN-SUFFIX,hornymatches.com
 DOMAIN-SUFFIX,hoshusokuhou.com
 DOMAIN-SUFFIX,hostevaluate.com
+DOMAIN-SUFFIX,hostingerapp.com
 DOMAIN-SUFFIX,hot-sex-tube.com
 DOMAIN-SUFFIX,hotcrazymess.com
 DOMAIN-SUFFIX,hotladsworld.com
@@ -16638,7 +16655,6 @@ DOMAIN-SUFFIX,iboy1069.us
 DOMAIN-SUFFIX,idbibank.in
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,iimanhua.cc
-DOMAIN-SUFFIX,imageban.ru
 DOMAIN-SUFFIX,imageweb.ws
 DOMAIN-SUFFIX,immolist.ma
 DOMAIN-SUFFIX,imperiya.by
@@ -16697,6 +16713,7 @@ DOMAIN-SUFFIX,ifdesign.com
 DOMAIN-SUFFIX,ifenying.com
 DOMAIN-SUFFIX,ifxglobe.com
 DOMAIN-SUFFIX,igaworks.com
+DOMAIN-SUFFIX,ihateyou.com
 DOMAIN-SUFFIX,ijustine.com
 DOMAIN-SUFFIX,ikforums.com
 DOMAIN-SUFFIX,ikuajing.net
@@ -18425,7 +18442,6 @@ DOMAIN-SUFFIX,kpvpn.com
 DOMAIN-SUFFIX,krash.net
 DOMAIN-SUFFIX,krx18.com
 DOMAIN-SUFFIX,krypt.com
-DOMAIN-SUFFIX,ks224.com
 DOMAIN-SUFFIX,ks661.com
 DOMAIN-SUFFIX,ksvpn.com
 DOMAIN-SUFFIX,ktv58.net
@@ -18808,6 +18824,7 @@ DOMAIN-SUFFIX,koshin-s.co.jp
 DOMAIN-SUFFIX,kristaps.id.lv
 DOMAIN-SUFFIX,kyoto-np.co.jp
 DOMAIN-SUFFIX,kashtanka.mobi
+DOMAIN-SUFFIX,kemonodon.club
 DOMAIN-SUFFIX,kanghealth.com
 DOMAIN-SUFFIX,kanglesoft.com
 DOMAIN-SUFFIX,kanmaoxian.com
@@ -19795,6 +19812,7 @@ DOMAIN-SUFFIX,lookatgame.ru
 DOMAIN-SUFFIX,loudtronix.co
 DOMAIN-SUFFIX,loudtronix.me
 DOMAIN-SUFFIX,ludosphere.fr
+DOMAIN-SUFFIX,lahat.computer
 DOMAIN-SUFFIX,lanther.com.ar
 DOMAIN-SUFFIX,laplaza.com.tw
 DOMAIN-SUFFIX,lawdata.com.tw
@@ -20818,7 +20836,6 @@ DOMAIN-SUFFIX,muslim.org
 DOMAIN-SUFFIX,mutyun.com
 DOMAIN-SUFFIX,mwumba.com
 DOMAIN-SUFFIX,mxtube.net
-DOMAIN-SUFFIX,my3xxx.com
 DOMAIN-SUFFIX,mycams.com
 DOMAIN-SUFFIX,mydati.com
 DOMAIN-SUFFIX,myddns.com
@@ -22613,7 +22630,6 @@ DOMAIN-SUFFIX,nettv.live
 DOMAIN-SUFFIX,nex24.news
 DOMAIN-SUFFIX,nostr.wine
 DOMAIN-SUFFIX,nydus.info
-DOMAIN-SUFFIX,n23855.com
 DOMAIN-SUFFIX,n88830.com
 DOMAIN-SUFFIX,n88860.com
 DOMAIN-SUFFIX,n88888.vip
@@ -23553,7 +23569,6 @@ DOMAIN-SUFFIX,o3o.ca
 DOMAIN-SUFFIX,obe.rs
 DOMAIN-SUFFIX,oke.io
 DOMAIN-SUFFIX,okk.tw
-DOMAIN-SUFFIX,ome.tv
 DOMAIN-SUFFIX,omk.ru
 DOMAIN-SUFFIX,oo5.co
 DOMAIN-SUFFIX,ora.sh
@@ -23596,7 +23611,6 @@ DOMAIN-SUFFIX,otto.de
 DOMAIN-SUFFIX,ovpn.se
 DOMAIN-SUFFIX,ox.ac.uk
 DOMAIN-SUFFIX,o29o.com
-DOMAIN-SUFFIX,o58c.com
 DOMAIN-SUFFIX,o8tv.com
 DOMAIN-SUFFIX,oann.com
 DOMAIN-SUFFIX,ocry.com
@@ -23650,6 +23664,7 @@ DOMAIN-SUFFIX,occrp.org
 DOMAIN-SUFFIX,ochin.org
 DOMAIN-SUFFIX,odcoc.com
 DOMAIN-SUFFIX,offeo.com
+DOMAIN-SUFFIX,ofiii.com
 DOMAIN-SUFFIX,ogate.org
 DOMAIN-SUFFIX,oglaf.com
 DOMAIN-SUFFIX,ohchr.org
@@ -23734,6 +23749,7 @@ DOMAIN-SUFFIX,olumpo.com
 DOMAIN-SUFFIX,omeetu.com
 DOMAIN-SUFFIX,omegle.com
 DOMAIN-SUFFIX,omgvpn.top
+DOMAIN-SUFFIX,omni-x.net
 DOMAIN-SUFFIX,onamae.com
 DOMAIN-SUFFIX,onehub.com
 DOMAIN-SUFFIX,onejav.com
@@ -23868,7 +23884,6 @@ DOMAIN-SUFFIX,overchat.ai
 DOMAIN-SUFFIX,omnia.com.mx
 DOMAIN-SUFFIX,oricon.co.jp
 DOMAIN-SUFFIX,owenweb.site
-DOMAIN-SUFFIX,oceanzen.org
 DOMAIN-SUFFIX,oculusvr.com
 DOMAIN-SUFFIX,oeglobal.org
 DOMAIN-SUFFIX,offchain.pub
@@ -26125,6 +26140,7 @@ DOMAIN-SUFFIX,profootballtalk.com
 DOMAIN-SUFFIX,projectstardust.org
 DOMAIN-SUFFIX,prometheanworld.com
 DOMAIN-SUFFIX,providentliving.org
+DOMAIN-SUFFIX,public-sex-porn.com
 DOMAIN-SUFFIX,publicity4music.com
 DOMAIN-SUFFIX,parlamentnilisty.cz
 DOMAIN-SUFFIX,platen-gymnasium.de
@@ -26598,6 +26614,7 @@ DOMAIN-SUFFIX,relay.com
 DOMAIN-SUFFIX,remax.com
 DOMAIN-SUFFIX,renfe.com
 DOMAIN-SUFFIX,resao.com
+DOMAIN-SUFFIX,retro.app
 DOMAIN-SUFFIX,rexxx.com
 DOMAIN-SUFFIX,rexxx.org
 DOMAIN-SUFFIX,rferl.com
@@ -28139,7 +28156,6 @@ DOMAIN-SUFFIX,sexlist.tv
 DOMAIN-SUFFIX,sha-256.io
 DOMAIN-SUFFIX,shanhai.me
 DOMAIN-SUFFIX,shebang.tv
-DOMAIN-SUFFIX,shifter.io
 DOMAIN-SUFFIX,shinobi.jp
 DOMAIN-SUFFIX,shopbuy.us
 DOMAIN-SUFFIX,shuyaya.cc
@@ -28564,6 +28580,7 @@ DOMAIN-SUFFIX,shadbase.com
 DOMAIN-SUFFIX,shadyspa.com
 DOMAIN-SUFFIX,shafaqna.com
 DOMAIN-SUFFIX,shanghai.ist
+DOMAIN-SUFFIX,shanlian.app
 DOMAIN-SUFFIX,share001.net
 DOMAIN-SUFFIX,share001.org
 DOMAIN-SUFFIX,share666.com
@@ -29077,6 +29094,7 @@ DOMAIN-SUFFIX,statistics.gr
 DOMAIN-SUFFIX,storjshare.io
 DOMAIN-SUFFIX,stream-mdh.co
 DOMAIN-SUFFIX,streamporn.pw
+DOMAIN-SUFFIX,stripchats.io
 DOMAIN-SUFFIX,suberpinus.pt
 DOMAIN-SUFFIX,subsmovies.me
 DOMAIN-SUFFIX,sukhumcity.ru
@@ -29863,6 +29881,7 @@ DOMAIN-SUFFIX,shemaleporntube.tv
 DOMAIN-SUFFIX,socialmediawall.me
 DOMAIN-SUFFIX,spotlight-media.jp
 DOMAIN-SUFFIX,stablediffusion.fr
+DOMAIN-SUFFIX,studyinbudapest.hu
 DOMAIN-SUFFIX,sistelligent.com.mx
 DOMAIN-SUFFIX,straitstimes.com.sg
 DOMAIN-SUFFIX,skydivedurban.co.za
@@ -30398,6 +30417,7 @@ DOMAIN-SUFFIX,tusi8.com
 DOMAIN-SUFFIX,tuvpn.com
 DOMAIN-SUFFIX,tvdy1.com
 DOMAIN-SUFFIX,tvvpn.com
+DOMAIN-SUFFIX,tw-av.com
 DOMAIN-SUFFIX,tw116.com
 DOMAIN-SUFFIX,tw789.net
 DOMAIN-SUFFIX,twaku.com
@@ -30407,7 +30427,6 @@ DOMAIN-SUFFIX,twcah.org
 DOMAIN-SUFFIX,twcnn.net
 DOMAIN-SUFFIX,twdvd.com
 DOMAIN-SUFFIX,twftp.org
-DOMAIN-SUFFIX,twhbl.com
 DOMAIN-SUFFIX,twibs.com
 DOMAIN-SUFFIX,twich.com
 DOMAIN-SUFFIX,twimg.com
@@ -30556,6 +30575,7 @@ DOMAIN-SUFFIX,thegay.com
 DOMAIN-SUFFIX,thehun.com
 DOMAIN-SUFFIX,thehun.net
 DOMAIN-SUFFIX,thehun.pro
+DOMAIN-SUFFIX,thelab.uno
 DOMAIN-SUFFIX,theqoo.net
 DOMAIN-SUFFIX,thewgo.org
 DOMAIN-SUFFIX,theync.com
@@ -31046,7 +31066,6 @@ DOMAIN-SUFFIX,teenpies.com
 DOMAIN-SUFFIX,teenport.com
 DOMAIN-SUFFIX,teensnow.com
 DOMAIN-SUFFIX,teentugs.com
-DOMAIN-SUFFIX,tehuianz.com
 DOMAIN-SUFFIX,tekerala.org
 DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.org
@@ -31332,6 +31351,7 @@ DOMAIN-SUFFIX,themebeta.com
 DOMAIN-SUFFIX,themgoods.com
 DOMAIN-SUFFIX,themitbbs.com
 DOMAIN-SUFFIX,thepixora.com
+DOMAIN-SUFFIX,theraworx.com
 DOMAIN-SUFFIX,therecord.com
 DOMAIN-SUFFIX,thestreet.com
 DOMAIN-SUFFIX,thetvking.com
@@ -31398,6 +31418,7 @@ DOMAIN-SUFFIX,trbinance.com
 DOMAIN-SUFFIX,trendsmap.com
 DOMAIN-SUFFIX,trithucvn.org
 DOMAIN-SUFFIX,truth-out.org
+DOMAIN-SUFFIX,trychatgp.com
 DOMAIN-SUFFIX,ts-dating.com
 DOMAIN-SUFFIX,tsemtulku.com
 DOMAIN-SUFFIX,tsescorts.com
@@ -31485,7 +31506,6 @@ DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,thairath.co.th
 DOMAIN-SUFFIX,the-star.co.ke
 DOMAIN-SUFFIX,theoldie.co.uk
-DOMAIN-SUFFIX,thetimes.co.uk
 DOMAIN-SUFFIX,tokyo-np.co.jp
 DOMAIN-SUFFIX,toonippo.co.jp
 DOMAIN-SUFFIX,tv-asahi.co.jp
@@ -32668,6 +32688,7 @@ DOMAIN-SUFFIX,uu777.net
 DOMAIN-SUFFIX,uuapi.net
 DOMAIN-SUFFIX,uun57.com
 DOMAIN-SUFFIX,uuu36.net
+DOMAIN-SUFFIX,uuxtv.com
 DOMAIN-SUFFIX,uygur.com
 DOMAIN-SUFFIX,ubcnet.ca
 DOMAIN-SUFFIX,uflash.tv
@@ -32696,6 +32717,7 @@ DOMAIN-SUFFIX,u-file.net
 DOMAIN-SUFFIX,u89168.com
 DOMAIN-SUFFIX,ua-cam.com
 DOMAIN-SUFFIX,ua1lib.org
+DOMAIN-SUFFIX,uaa002.com
 DOMAIN-SUFFIX,ub8one.com
 DOMAIN-SUFFIX,ubatoo.com
 DOMAIN-SUFFIX,ubddns.org
@@ -33132,7 +33154,6 @@ DOMAIN-SUFFIX,veg.ca
 DOMAIN-SUFFIX,vgp.de
 DOMAIN-SUFFIX,vhx.tv
 DOMAIN-SUFFIX,vid.me
-DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,voi.id
 DOMAIN-SUFFIX,vos.io
 DOMAIN-SUFFIX,vpn.ac
@@ -34012,6 +34033,7 @@ DOMAIN-SUFFIX,wit.im
 DOMAIN-SUFFIX,wna.jp
 DOMAIN-SUFFIX,wnr.ai
 DOMAIN-SUFFIX,wsj.de
+DOMAIN-SUFFIX,www.ac
 DOMAIN-SUFFIX,w66.com
 DOMAIN-SUFFIX,w88.com
 DOMAIN-SUFFIX,web.app
@@ -34050,7 +34072,6 @@ DOMAIN-SUFFIX,wzfk.cc
 DOMAIN-SUFFIX,wd.bible
 DOMAIN-SUFFIX,ws.or.kr
 DOMAIN-SUFFIX,w3s.link
-DOMAIN-SUFFIX,www.news
 DOMAIN-SUFFIX,w1g2.org
 DOMAIN-SUFFIX,w24j.com
 DOMAIN-SUFFIX,w3il.com
@@ -34670,6 +34691,7 @@ DOMAIN-SUFFIX,wealth.com.tw
 DOMAIN-SUFFIX,wegood.com.tw
 DOMAIN-SUFFIX,werich.idv.tw
 DOMAIN-SUFFIX,waikato.ac.nz
+DOMAIN-SUFFIX,wootalk.today
 DOMAIN-SUFFIX,woodland.cafe
 DOMAIN-SUFFIX,wowgirls.club
 DOMAIN-SUFFIX,w3schools.com
@@ -35117,6 +35139,7 @@ DOMAIN-SUFFIX,worldslastchance.com
 DOMAIN-SUFFIX,worldstockmarket.net
 DOMAIN-SUFFIX,watchmygirlfriend.tv
 DOMAIN-SUFFIX,www.lorenzetti.com.br
+DOMAIN-SUFFIX,woodpeckersnest.space
 DOMAIN-SUFFIX,wagingnonviolence.org
 DOMAIN-SUFFIX,watchporninpublic.com
 DOMAIN-SUFFIX,wavelinemarketing.com
@@ -36305,6 +36328,7 @@ DOMAIN-SUFFIX,yayabay.com
 DOMAIN-SUFFIX,yayabay.net
 DOMAIN-SUFFIX,yedxjav.com
 DOMAIN-SUFFIX,yegangs.com
+DOMAIN-SUFFIX,yeguodj.com
 DOMAIN-SUFFIX,yeptube.com
 DOMAIN-SUFFIX,yesasia.com
 DOMAIN-SUFFIX,yescams.com
