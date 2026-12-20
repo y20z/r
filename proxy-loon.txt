@@ -1,15 +1,14 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-20 07:48:51
+# UPDATED: 2026-12-20 12:21:14
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37111
+# DOMAIN-SUFFIX: 37112
 # DOMAIN-KEYWORD: 64
 # DOMAIN-WILDCARD: 3
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
 # ADDED: 1
-# REMOVED: 3
-# TOTAL: 37202 (自定义:118条 + greatfire:35697条 + gfwlist:1373条 + telegram:14条)
+# TOTAL: 37203 (自定义:119条 + greatfire:35697条 + gfwlist:1373条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -14417,6 +14416,7 @@
 .greenandlight.net
 .greenwichtime.com
 .gretchenrubin.com
+.gynodiversity.com
 .go-to-zlibrary.se
 .goldensolution.vn
 .gwinnett.k12.ga.us
