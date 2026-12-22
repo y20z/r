@@ -1,12 +1,13 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-22 21:02:10
+# UPDATED: 2026-12-23 01:07:45
 # REPO: https://github.com/y20z/y
 # DOMAIN: 32
-# DOMAIN-SUFFIX: 6882
-# DOMAIN-KEYWORD: 39
+# DOMAIN-SUFFIX: 6887
+# DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
-# TOTAL: 6975 (自定义:87条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
+# ADDED: 8
+# TOTAL: 6983 (自定义:95条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
 
 api.blipsandchitz.me
 analytics.strava.com
@@ -754,6 +755,7 @@ xtratime.qcomgeo2.com
 .api-building.fun
 .apigwtencent.com
 .apple-mapkit.com
+.appsflyersdk.com
 .azure-apihub.net
 .animetorrents.me
 .aliyundrive.cloud
@@ -777,6 +779,7 @@ xtratime.qcomgeo2.com
 .alibabacloud.com.my
 .alibabacloud.com.sg
 .alibabacloud.com.tw
+.abetterinternet.org
 .ai-kaleidoscope.com
 .airchinalimited.com
 .alibabachengdun.com
@@ -1873,6 +1876,7 @@ xtratime.qcomgeo2.com
 .dbank.com
 .dd373.com
 .ddooo.com
+.deepl.com
 .dfcfw.com
 .dfham.com
 .dgtle.com
@@ -3117,6 +3121,7 @@ xtratime.qcomgeo2.com
 .ihuman.com
 .ikafan.com
 .imacos.top
+.imarkr.com
 .imcome.net
 .imedao.com
 .img4me.com
@@ -4002,6 +4007,7 @@ xtratime.qcomgeo2.com
 .langrenclub.com
 .leetcode-cn.com
 .lenovoimage.com
+.letsencrypt.org
 .liangxinyao.com
 .lianlianpay.com
 .liaoxuefeng.com
@@ -6938,6 +6944,7 @@ DOMAIN-KEYWORD,duobao
 DOMAIN-KEYWORD,deepseek
 DOMAIN-KEYWORD,dplayersvideostatic
 DOMAIN-KEYWORD,ffzy-online
+DOMAIN-KEYWORD,frankfurter
 DOMAIN-KEYWORD,flightradar24
 DOMAIN-KEYWORD,go2yd
 DOMAIN-KEYWORD,huawei
@@ -6945,6 +6952,7 @@ DOMAIN-KEYWORD,iios
 DOMAIN-KEYWORD,imgtp
 DOMAIN-KEYWORD,ifconfig
 DOMAIN-KEYWORD,jdpay
+DOMAIN-KEYWORD,kapa
 DOMAIN-KEYWORD,local
 DOMAIN-KEYWORD,lz-cdn
 DOMAIN-KEYWORD,liangzipic
@@ -6955,6 +6963,7 @@ DOMAIN-KEYWORD,picsew
 DOMAIN-KEYWORD,qhimg
 DOMAIN-KEYWORD,stun
 DOMAIN-KEYWORD,stgowan
+DOMAIN-KEYWORD,scripting
 DOMAIN-KEYWORD,vpimg
 DOMAIN-KEYWORD,wasu
 DOMAIN-KEYWORD,xiami
