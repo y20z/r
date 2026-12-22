@@ -1,12 +1,13 @@
 # NAME: direct.txt
-# UPDATED: 2026-12-22 21:02:10
+# UPDATED: 2026-12-23 01:07:45
 # REPO: https://github.com/y20z/y
 # DOMAIN: 32
-# DOMAIN-SUFFIX: 6882
-# DOMAIN-KEYWORD: 39
+# DOMAIN-SUFFIX: 6887
+# DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
-# TOTAL: 6975 (自定义:87条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
+# ADDED: 8
+# TOTAL: 6983 (自定义:95条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
 
 DOMAIN,api.blipsandchitz.me
 DOMAIN,analytics.strava.com
@@ -754,6 +755,7 @@ DOMAIN-SUFFIX,anjukestatic.com
 DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,apigwtencent.com
 DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,azure-apihub.net
 DOMAIN-SUFFIX,animetorrents.me
 DOMAIN-SUFFIX,aliyundrive.cloud
@@ -777,6 +779,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,abetterinternet.org
 DOMAIN-SUFFIX,ai-kaleidoscope.com
 DOMAIN-SUFFIX,airchinalimited.com
 DOMAIN-SUFFIX,alibabachengdun.com
@@ -1873,6 +1876,7 @@ DOMAIN-SUFFIX,dayoo.com
 DOMAIN-SUFFIX,dbank.com
 DOMAIN-SUFFIX,dd373.com
 DOMAIN-SUFFIX,ddooo.com
+DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,dfcfw.com
 DOMAIN-SUFFIX,dfham.com
 DOMAIN-SUFFIX,dgtle.com
@@ -3117,6 +3121,7 @@ DOMAIN-SUFFIX,iheima.com
 DOMAIN-SUFFIX,ihuman.com
 DOMAIN-SUFFIX,ikafan.com
 DOMAIN-SUFFIX,imacos.top
+DOMAIN-SUFFIX,imarkr.com
 DOMAIN-SUFFIX,imcome.net
 DOMAIN-SUFFIX,imedao.com
 DOMAIN-SUFFIX,img4me.com
@@ -4002,6 +4007,7 @@ DOMAIN-SUFFIX,landiannews.com
 DOMAIN-SUFFIX,langrenclub.com
 DOMAIN-SUFFIX,leetcode-cn.com
 DOMAIN-SUFFIX,lenovoimage.com
+DOMAIN-SUFFIX,letsencrypt.org
 DOMAIN-SUFFIX,liangxinyao.com
 DOMAIN-SUFFIX,lianlianpay.com
 DOMAIN-SUFFIX,liaoxuefeng.com
@@ -6938,6 +6944,7 @@ DOMAIN-KEYWORD,duobao
 DOMAIN-KEYWORD,deepseek
 DOMAIN-KEYWORD,dplayersvideostatic
 DOMAIN-KEYWORD,ffzy-online
+DOMAIN-KEYWORD,frankfurter
 DOMAIN-KEYWORD,flightradar24
 DOMAIN-KEYWORD,go2yd
 DOMAIN-KEYWORD,huawei
@@ -6945,6 +6952,7 @@ DOMAIN-KEYWORD,iios
 DOMAIN-KEYWORD,imgtp
 DOMAIN-KEYWORD,ifconfig
 DOMAIN-KEYWORD,jdpay
+DOMAIN-KEYWORD,kapa
 DOMAIN-KEYWORD,local
 DOMAIN-KEYWORD,lz-cdn
 DOMAIN-KEYWORD,liangzipic
@@ -6955,6 +6963,7 @@ DOMAIN-KEYWORD,picsew
 DOMAIN-KEYWORD,qhimg
 DOMAIN-KEYWORD,stun
 DOMAIN-KEYWORD,stgowan
+DOMAIN-KEYWORD,scripting
 DOMAIN-KEYWORD,vpimg
 DOMAIN-KEYWORD,wasu
 DOMAIN-KEYWORD,xiami
