@@ -1,13 +1,14 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-22 17:52:27
+# UPDATED: 2026-12-22 21:02:10
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37177
+# DOMAIN-SUFFIX: 37178
 # DOMAIN-KEYWORD: 64
-# DOMAIN-WILDCARD: 3
+# DOMAIN-WILDCARD: 4
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# TOTAL: 37268 (自定义:120条 + greatfire:35765条 + gfwlist:1369条 + telegram:14条)
+# ADDED: 2
+# TOTAL: 37270 (自定义:122条 + greatfire:35765条 + gfwlist:1369条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -31337,6 +31338,7 @@
 .tabootube.xxx
 .taco-land.net
 .tadiao100.com
+.tailscale.com
 .taisounds.com
 .taiwanhot.net
 .taiwanhrj.org
@@ -37250,6 +37252,7 @@ DOMAIN-KEYWORD,v2core
 DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,webmaster
 DOMAIN-KEYWORD,youtube
+DOMAIN-WILDCARD,aperture.tail*.ts.net
 DOMAIN-WILDCARD,boxun*.azurewebsites.net
 DOMAIN-WILDCARD,cdn*.i-scmp.com
 DOMAIN-WILDCARD,img*.picturedip.com
