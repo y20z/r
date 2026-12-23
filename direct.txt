@@ -1,12 +1,11 @@
 # NAME: direct.txt
-# UPDATED: 2026-12-23 01:07:45
+# UPDATED: 2026-12-23 20:03:29
 # REPO: https://github.com/y20z/y
 # DOMAIN: 32
 # DOMAIN-SUFFIX: 6887
 # DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
-# ADDED: 8
 # TOTAL: 6983 (自定义:95条 + v2fly:6315条 + acl4ssr:173条 + blackmatrix7:400条)
 
 DOMAIN,api.blipsandchitz.me
