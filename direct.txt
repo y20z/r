@@ -1,5 +1,5 @@
 # NAME: direct.txt
-# UPDATED: 2026-12-24 15:22:47
+# UPDATED: 2026-12-24 18:50:13
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
 # DOMAIN-SUFFIX: 6505
