@@ -1,5 +1,5 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-24 12:58:31
+# UPDATED: 2026-12-24 13:11:43
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
 # DOMAIN-SUFFIX: 6505
@@ -7,8 +7,6 @@
 # IP-CIDR: 16
 # IP-CIDR6: 6
 # GEOIP: 2
-# ADDED: 2
-# REMOVED: 396
 # TOTAL: 6589 (geoip:2条 + 自定义:99条 + v2fly:6315条 + acl4ssr:173条)
 
 api.blipsandchitz.me
