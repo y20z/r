@@ -1,5 +1,5 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-24 14:57:55
+# UPDATED: 2026-12-24 15:22:47
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
 # DOMAIN-SUFFIX: 6505
