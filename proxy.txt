@@ -1,5 +1,5 @@
 # NAME: proxy.txt
-# UPDATED: 2026-12-24 18:50:13
+# UPDATED: 2026-12-24 19:18:48
 # REPO: https://github.com/y20z/y
 # DOMAIN-SUFFIX: 37235
 # DOMAIN-KEYWORD: 66
