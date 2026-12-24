@@ -1,13 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-24 13:11:43
+# UPDATED: 2026-12-24 14:57:55
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37220
+# DOMAIN-SUFFIX: 37235
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# TOTAL: 37314 (自定义:124条 + greatfire:35806条 + gfwlist:1370条 + telegram:14条)
+# ADDED: 32
+# REMOVED: 17
+# TOTAL: 37329 (自定义:124条 + greatfire:35822条 + gfwlist:1369条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -491,6 +493,7 @@
 .40088.cc
 .43626.cn
 .54647.io
+.67167.cc
 .75230.cn
 .84000.co
 .90033.cc
@@ -1328,7 +1331,6 @@
 .439508.xyz
 .443658.com
 .460091.com
-.464359.xyz
 .466453.com
 .467469.xyz
 .474233.com
@@ -1832,6 +1834,7 @@
 .666forum.com
 .777xporn.com
 .800notes.com
+.941novel.com
 .989i989i.com
 .1000giri.net
 .1000lela.com
@@ -2343,6 +2346,7 @@
 .ally.com
 .anix.moe
 .ao79.com
+.apkz.com
 .aple.com
 .arkm.com
 .arph.org
@@ -2442,7 +2446,6 @@
 .aa656.net
 .aa701.com
 .aa835.net
-.aa888.com
 .aaa26.net
 .aaakk.org
 .aajjj.com
@@ -3115,6 +3118,7 @@
 .auntmia.com
 .auraria.org
 .auzonet.com
+.av789gg.com
 .avenues.org
 .avhd101.com
 .avninga.com
@@ -5250,7 +5254,6 @@
 .biolitec.de
 .bisafans.de
 .bitflyer.jp
-.bitrix24.ru
 .bitvenus.me
 .bizegate.gr
 .blackbox.ai
@@ -6244,6 +6247,7 @@
 .blanchard-tech.net
 .blenderartists.com
 .blockedinchina.net
+.blockedonweibo.com
 .bluemonkeyfish.com
 .boardgamearena.com
 .bodyfluids-jav.com
@@ -6929,6 +6933,7 @@
 .c58321.com
 .c88588.com
 .c88788.com
+.ca1055.com
 .ca1166.com
 .ca1lib.org
 .ca2055.com
@@ -7348,7 +7353,6 @@
 .chatgptx.de
 .chatkira.ai
 .chenpipi.cn
-.chin-chi.ch
 .chinaaid.us
 .chinesen.de
 .chunchao.ai
@@ -7564,6 +7568,7 @@
 .camwhores.co
 .camwhores.tv
 .carswitch.ae
+.celiameow.cc
 .chalaoshi.de
 .changenow.io
 .character.ai
@@ -8986,6 +8991,7 @@
 .dec21.com
 .dec22.com
 .dec23.com
+.dec24.com
 .deeps.net
 .deggo.fyi
 .delem.com
@@ -9029,6 +9035,7 @@
 .doom9.org
 .doovi.com
 .dopus.com
+.dpdns.org
 .dpool.top
 .dporn.com
 .drgan.net
@@ -9753,6 +9760,7 @@
 .december20.com
 .december22.com
 .december23.com
+.december24.com
 .definebabe.com
 .deflowered.net
 .derpibooru.org
@@ -9863,6 +9871,7 @@
 .desiringgod.org
 .desixxxtube.org
 .detroitnews.com
+.development.org
 .deviantclip.com
 .dewikipedia.org
 .dexscreener.com
@@ -11459,6 +11468,7 @@
 .faryne.tw
 .fathom.fm
 .feeder.co
+.feisar.de
 .femboy.ad
 .fenlin.ru
 .ferdus.ir
@@ -12027,6 +12037,7 @@
 .finnciti.com
 .finvance.com
 .fireball.com
+.firebase.com
 .firecams.com
 .fireconf.net
 .firstbgg.com
@@ -13157,6 +13168,7 @@
 .goal8.tv
 .godex.io
 .gongm.in
+.goose.ai
 .gosen.jp
 .gousa.tw
 .grjsq.tv
@@ -14467,7 +14479,6 @@
 .globalproject.info
 .galapagosstore.com
 .games2download.com
-.gan-compliance.com
 .gardennetworks.com
 .gaypornarchive.com
 .gerefoundation.org
@@ -14565,7 +14576,6 @@
 .gatestoneinstitute.org
 .giantgroup-cycling.com
 .gifdeliverynetwork.com
-.gingerbreadcookies.com
 .girlsexwithanimals.com
 .globalriskinsights.com
 .globalvillagespace.com
@@ -15588,7 +15598,6 @@
 .hotntubes.com
 .hotscopes.net
 .hottystop.com
-.hotwheels.com
 .hotzxgirl.com
 .hqerotica.com
 .hqsextube.xxx
@@ -16842,6 +16851,7 @@
 .instagrid.me
 .intercity.pl
 .invidious.io
+.ipaddress.my
 .ipredator.se
 .ipscmatch.de
 .italynews.it
@@ -17716,6 +17726,7 @@
 .jc2map.info
 .jcvisa.info
 .jdblog.site
+.j-total.net
 .jackjia.com
 .jacobin.com
 .jafonet.com
@@ -17741,6 +17752,7 @@
 .javhihi.com
 .javhoho.com
 .javhuge.com
+.javideo.net
 .javjack.com
 .javleak.com
 .javmenu.com
@@ -18079,7 +18091,6 @@
 .jinlianchu.com
 .jinlisting.com
 .jinroukong.com
-.jinshagt88.com
 .jintiao888.com
 .jiumodiary.com
 .jizzbunker.com
@@ -18702,6 +18713,7 @@
 .kfccloud.cc
 .khamenei.ir
 .khilafah.nl
+.kkuriren.se
 .klartale.no
 .klicktel.de
 .kseneman.si
@@ -19075,7 +19087,6 @@
 .ld7.bet
 .lds.org
 .lhm.org
-.ls2.app
 .lsm.org
 .lun.com
 .lyz.com
@@ -19234,7 +19245,6 @@
 .lovpn.com
 .lpvpn.com
 .lsptu.com
-.lt113.com
 .lt118.com
 .lt260.com
 .lt666.xyz
@@ -21475,9 +21485,7 @@
 .masutabe.info
 .meizhong.blog
 .mgscl772.link
-.mgscl774.link
 .mgscl775.link
-.mgscl779.link
 .moefuns1.work
 .morphium.info
 .mp3quack.live
@@ -21988,6 +21996,7 @@
 .masiukiewicz.pl
 .masterbranch.co
 .meden-market.eu
+.mediafactory.jp
 .meganoticias.cl
 .meltanyossag.hu
 .mercadolibre.cl
@@ -22877,7 +22886,6 @@
 .narkasa.com
 .natch20.com
 .nautube.com
-.nb16688.com
 .nbcnews.com
 .nctimes.com
 .nechung.org
@@ -22917,6 +22925,7 @@
 .nflxext.com
 .nflximg.com
 .nflximg.net
+.nftscan.com
 .ngazete.com
 .nghmaty.com
 .nghmaty.net
@@ -26970,6 +26979,7 @@
 .receive.news
 .redporn.porn
 .resilia.shop
+.riolu00.link
 .r-fiddle.org
 .racknerd.com
 .radarbox.com
@@ -27084,6 +27094,7 @@
 .readtiger.com
 .recurbate.com
 .redbubble.com
+.reference.org
 .rejectccp.com
 .rejectccp.org
 .rekhankan.com
@@ -29016,7 +29027,6 @@
 .sixthtone.com
 .skillfeed.com
 .skladchik.com
-.skysports.com
 .slinkyman.net
 .slowerssr.com
 .slushpool.com
@@ -29450,6 +29460,7 @@
 .salth2ofish.com
 .samaaltariq.com
 .sangbogroup.com
+.santasleigh.com
 .saponeworld.com
 .saveclipbro.com
 .savethedate.foo
@@ -29886,6 +29897,7 @@
 .salemspectator.com
 .sanatanprabhat.org
 .sankakucomplex.com
+.santasreindeer.com
 .savetibetstore.org
 .scholarsatrisk.org
 .seahorseplanet.net
@@ -31870,6 +31882,7 @@
 .thirdmovies.com
 .thirty5tech.com
 .thongdreams.com
+.tianchenggo.com
 .tiantibooks.org
 .tianyabooks.com
 .tiaotiaowen.com
@@ -32555,6 +32568,7 @@
 .treasureislandmedia.com
 .torontopubliclibrary.ca
 .theislanderonline.com.au
+.testdatabasewebsense.com
 .thebestshemalevideos.com
 .thebharatexpressnews.com
 .theepicureanexplorer.com
@@ -32572,6 +32586,7 @@
 .thesunbehindtheclouds.com
 .transcontinentaltimes.com
 .trilliumhealthpartners.ca
+.testdatabaseforcepoint.com
 .the-inspection-company.com
 .tibetanbuddhistsociety.org
 .twitter-video-download.com
@@ -32837,7 +32852,6 @@
 .uzwil24.ch
 .ufam.edu.br
 .unix.org.pl
-.unsw.edu.au
 .upak.com.tw
 .usim.edu.my
 .ustv.com.tw
@@ -33211,6 +33225,7 @@
 .v1.mk
 .vh.pl
 .vk.me
+.v0.app
 .v9.com
 .va.gov
 .vc.com
@@ -34137,7 +34152,6 @@
 .wiki.gd
 .wnoz.de
 .wnsr.ag
-.work.gd
 .wozy.in
 .wroc.pl
 .wrtn.ai
@@ -34696,6 +34710,7 @@
 .wikpedia.com
 .wikpedia.org
 .willgren.com
+.windsurf.com
 .winterco.org
 .winwin28.net
 .wionnews.com
@@ -35193,6 +35208,7 @@
 .wildwestdomains.com
 .winonadailynews.com
 .woodmancastingx.com
+.wpenginepowered.com
 .wwwhelloworldai.com
 .wikiless.funami.tech
 .wanpiworldzoo.com.tw
@@ -35808,6 +35824,7 @@
 .x-videos.club
 .xcsqaewv.buzz
 .xhamster.desi
+.xingkong.date
 .xxxvideo.best
 .x2convert.com
 .xam000000.com
@@ -36046,6 +36063,7 @@
 .xv-horezeedipaif.com
 .xvideostravestis.net
 .xxx-adult-videos.com
+.xxx-girls-videos.com
 .xn--9iqy04a7fi01l.com
 .xn--czq75pvv1aj5c.org
 .xn--mes358a9urctx.com
@@ -36300,7 +36318,6 @@
 .yl6655.org
 .yl6868.com
 .yl7733.org
-.yl7799.org
 .ylbylc.com
 .ylgjjj.app
 .yo-sex.com
