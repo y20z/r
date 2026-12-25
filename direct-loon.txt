@@ -1,13 +1,14 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-24 19:49:41
+# UPDATED: 2026-12-26 06:13:31
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 6505
+# DOMAIN-SUFFIX: 6507
 # DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
 # GEOIP: 2
-# TOTAL: 6589 (geoip:2条 + 自定义:99条 + v2fly:6315条 + acl4ssr:173条)
+# ADDED: 2
+# TOTAL: 6591 (geoip:2条 + 自定义:99条 + v2fly:6317条 + acl4ssr:173条)
 
 api.blipsandchitz.me
 cn.download.nvidia.com
@@ -2500,6 +2501,7 @@ xtratime.qcomgeo2.com
 .geekbang.org
 .geekpark.net
 .geektool.top
+.geevisit.com
 .geilicdn.com
 .gelaiyun.net
 .giftatdw.com
@@ -2526,6 +2528,7 @@ xtratime.qcomgeo2.com
 .goto-game.org
 .govqcloud.com
 .growingio.com
+.gsensebot.com
 .guanyierp.com
 .guoxinmac.com
 .goto-game.mobi
