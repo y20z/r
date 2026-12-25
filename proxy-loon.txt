@@ -1,13 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-24 19:49:41
+# UPDATED: 2026-12-26 06:13:31
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37235
+# DOMAIN-SUFFIX: 37259
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# TOTAL: 37329 (自定义:124条 + greatfire:35822条 + gfwlist:1369条 + telegram:14条)
+# ADDED: 36
+# REMOVED: 12
+# TOTAL: 37353 (自定义:124条 + greatfire:35845条 + gfwlist:1370条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -273,6 +275,7 @@
 .5chat.it
 .6do.news
 .6hcc.com
+.6hch.com
 .6mmh.com
 .7cow.com
 .7ibt.com
@@ -637,7 +640,6 @@
 .51cg3.com
 .51cg4.com
 .51cg7.com
-.51fan.one
 .51jav.org
 .51sec.org
 .51xtv.net
@@ -1134,6 +1136,7 @@
 .1617fa.com
 .1665jj.com
 .1665kf.com
+.1888mvp.cc
 .2022xx.xyz
 .2218av.com
 .2567hh.com
@@ -1354,6 +1357,7 @@
 .569989.xyz
 .571619.com
 .577099.com
+.583683.xyz
 .590555.xyz
 .596292.xyz
 .599499.com
@@ -1594,6 +1598,7 @@
 .1024sou.com
 .1090ys1.com
 .1090ys8.com
+.1200bps.xyz
 .1300kai.com
 .1336aaa.com
 .1386kai.com
@@ -1603,6 +1608,7 @@
 .1688.com.au
 .1716fff.com
 .1837ylt.com
+.1888ceo.com
 .1984bbs.com
 .1984bbs.org
 .1991way.com
@@ -1845,6 +1851,9 @@
 .1310news.com
 .1470wmbd.com
 .1688porn.com
+.1888ty17.com
+.1888ty19.com
+.1888ty78.com
 .1984blog.com
 .2000vip1.com
 .4422buyu.com
@@ -2776,7 +2785,6 @@
 .aoxvpn.net
 .aoxx69.com
 .aoxx69.net
-.apache.org
 .apalon.com
 .apigee.com
 .apk-dl.com
@@ -4463,6 +4471,7 @@
 .bmqs.net
 .bn65.com
 .bobx.com
+.bose.com
 .boum.org
 .boye.xyz
 .bp4x.com
@@ -5431,7 +5440,6 @@
 .blogspot.org
 .blowjobs.com
 .bltechz2.pro
-.bluehost.com
 .bluemove.net
 .bluesign.com
 .bluffave.com
@@ -6175,6 +6183,7 @@
 .blazinghosted.com
 .blazingseollc.com
 .blockediniran.com
+.blog-newstime.com
 .bloggersideas.com
 .bloombergview.com
 .blowingupbits.com
@@ -6339,7 +6348,6 @@
 .ballbusting-guru.org
 .bankofbaroda-usa.com
 .bathandbodyworks.com
-.bedbathandbeyond.com
 .belajarfalundafa.com
 .benningtonbanner.com
 .bestbook-library.com
@@ -6857,6 +6865,7 @@
 .cclife.ca
 .cefres.cz
 .celavi.ch
+.cellex.me
 .cenews.eu
 .certum.pl
 .cfruit.tw
@@ -7636,7 +7645,6 @@
 .cactusvpn.com
 .cafepress.com
 .calendarz.com
-.cambridge.org
 .camfinder.com
 .camonster.com
 .camtogays.com
@@ -10161,6 +10169,7 @@
 .daruliftaahlesunnat.net
 .democracychronicles.org
 .destinationflorence.com
+.dgxmusiconlinestore.net
 .disciplesofdisorder.com
 .dishenbuddhaarchive.org
 .dominionlifechinese.com
@@ -11365,6 +11374,7 @@
 .fc2cn.com
 .fcchk.org
 .fcgov.com
+.fclma.org
 .fdc64.org
 .feedx.net
 .feet9.com
@@ -11970,6 +11980,7 @@
 .freewww.info
 .fuhouse.city
 .f-secure.com
+.facebokk.com
 .facebook.com
 .facebook.net
 .facebook.org
@@ -13854,6 +13865,7 @@
 .got-game.org
 .got1shop.com
 .gotgeeks.com
+.gotomypc.com
 .gotprint.net
 .gottanut.com
 .gpt3demo.com
@@ -15041,7 +15053,6 @@
 .hj5633.com
 .hj5733.com
 .hj6092.com
-.hj6689.com
 .hj7723.com
 .hj9002.com
 .hj9003.com
@@ -17128,6 +17139,7 @@
 .iciciprulife.com
 .imago-images.com
 .impactgaming.com
+.impeachbiden.com
 .indiangfporn.com
 .indianporntv.net
 .indusscrolls.com
@@ -17964,6 +17976,7 @@
 .jpline.com.tw
 .jamyang.co.uk
 .johnsto.co.uk
+.javdove2.club
 .javshare.info
 .jm-comic.club
 .jmcomic1.mobi
@@ -18948,6 +18961,7 @@
 .kongjian888.com
 .kontenislam.com
 .kraftbrands.com
+.kryzastage2.com
 .ksided-dice.com
 .kylelemarbe.com
 .kawaiikawaii.jp
@@ -19247,6 +19261,7 @@
 .lt260.com
 .lt666.xyz
 .lts33.net
+.lty03.com
 .ltyun.org
 .lubed.com
 .lunar.icu
@@ -20482,6 +20497,7 @@
 .mailp.in
 .malmo.se
 .manus.im
+.manwa.cc
 .manwa.me
 .marwa.ro
 .masto.ai
@@ -21096,6 +21112,7 @@
 .moezone.org
 .mofosex.com
 .molihua.org
+.momotai.com
 .momswap.com
 .mondo64.com
 .moneydj.com
@@ -22369,6 +22386,7 @@
 .macarthuradvertiser.com.au
 .merimbulanewsweekly.com.au
 .mergersandinquisitions.com
+.merrychristmaseveryone.com
 .milanomalpensa-airport.com
 .missinternationalqueen.com
 .murrayvalleystandard.com.au
@@ -22580,7 +22598,6 @@
 .newsy.com
 .nexon.com
 .nexus.org
-.nfbox.com
 .nfemo.com
 .nfydd.com
 .ni-sd.com
@@ -23022,6 +23039,7 @@
 .ntdtv.com.tw
 .news24.co.za
 .nikkei.co.jp
+.nitter.click
 .nomura.co.jp
 .nzcity.co.nz
 .negocio.site
@@ -24243,6 +24261,7 @@
 .onepathnetwork.com
 .onlineradiobox.com
 .onlyindianporn.net
+.opennameserver.org
 .openweathermap.org
 .oppositesnakes.com
 .ourworldindata.org
@@ -25248,6 +25267,7 @@
 .putihome.org
 .pwastore.com
 .pyrosafe.com
+.pagepilot.ai
 .pavietnam.vn
 .pc-engine.cl
 .pehalnews.in
@@ -25623,6 +25643,7 @@
 .pornplaybb.com
 .pornrabbit.com
 .pornrewind.com
+.pornsexhub.com
 .pornsocket.com
 .pornstream.org
 .porntohard.com
@@ -25709,6 +25730,7 @@
 .potatomedia.co
 .pratikpatel.in
 .prendiporno.tv
+.privacy2026.st
 .proletarian.me
 .providosiki.ru
 .putlockerss.cc
@@ -26598,6 +26620,7 @@
 .rtvs.sk
 .runi.ca
 .rle.wiki
+.r4fo.com
 .rael.org
 .rame.net
 .rb82.com
@@ -26799,6 +26822,7 @@
 .rosi68.com
 .rosimm.com
 .rosisi.xyz
+.rostam.app
 .rouv98.xyz
 .rowlet.com
 .rowman.com
@@ -28478,6 +28502,7 @@
 .swapvpn.com
 .swedish.org
 .sweetim.com
+.syjidh1.xyz
 .symform.com
 .synapse.org
 .sync2it.com
@@ -28746,7 +28771,6 @@
 .spotflux.com
 .spotware.com
 .spreaker.com
-.springer.com
 .spruceit.com
 .spxx-map.net
 .spxxmaps.com
@@ -28764,6 +28788,7 @@
 .starryai.com
 .start-pl.com
 .startlap.com
+.startrek.com
 .steganos.com
 .steganos.net
 .stehekin.com
@@ -29895,7 +29920,6 @@
 .salemspectator.com
 .sanatanprabhat.org
 .sankakucomplex.com
-.santasreindeer.com
 .savetibetstore.org
 .scholarsatrisk.org
 .seahorseplanet.net
@@ -31130,6 +31154,7 @@
 .taobonfu.com
 .tapanwap.com
 .tapatalk.com
+.tassaron.com
 .tdesktop.com
 .teacholo.com
 .teamrock.com
@@ -32540,7 +32565,6 @@
 .thisisafricaonline.com
 .tonightsgirlfriend.com
 .topofstacksoftware.com
-.trackingsantaclaus.com
 .tradingview-widget.com
 .transsexualmassage.com
 .tropicaltraditions.com
@@ -33766,6 +33790,7 @@
 .vivatv.com.tw
 .verdict.co.uk
 .videopas.info
+.vortexia.wiki
 .vpnproxy.site
 .vainporno.com
 .vajrapani.org
@@ -34280,6 +34305,7 @@
 .wasap.my
 .webok.tw
 .webun.jp
+.welib.gl
 .wikis.tw
 .woman.ru
 .wombo.ai
@@ -34396,6 +34422,7 @@
 .win777.me
 .woopie.jp
 .woopie.tv
+.wowxxx.to
 .wretch.cc
 .wzyboy.im
 .wdd.idv.tw
@@ -34403,7 +34430,6 @@
 .wit.com.tw
 .wtb.com.tw
 .www.gov.pl
-.www.gov.uk
 .www.idf.il
 .wwx.idv.tw
 .wlsn.co.uk
@@ -36125,7 +36151,6 @@
 .y988.vip
 .yabo.com
 .yaho.com
-.yako.red
 .yale.edu
 .yatv.net
 .ybgj.com
@@ -36545,6 +36570,7 @@
 .youtaker.com
 .youtube2.com
 .youxi369.com
+.youzi188.com
 .ytmp3cut.com
 .ytscribe.com
 .yuanming.net
