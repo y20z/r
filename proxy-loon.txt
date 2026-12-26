@@ -1,15 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-26 06:13:31
+# UPDATED: 2026-12-27 06:59:14
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37259
+# DOMAIN-SUFFIX: 37287
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 36
-# REMOVED: 12
-# TOTAL: 37353 (自定义:124条 + greatfire:35845条 + gfwlist:1370条 + telegram:14条)
+# ADDED: 37
+# REMOVED: 9
+# TOTAL: 37381 (自定义:124条 + greatfire:35872条 + gfwlist:1371条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -1013,6 +1013,7 @@
 .50na50.net
 .50webs.com
 .51acg.buzz
+.51homes.ca
 .52rosi.com
 .52shuku.me
 .52shuwu.me
@@ -1065,6 +1066,7 @@
 .126bet.com
 .138txt.net
 .139fm.club
+.139gan.com
 .141jav.com
 .142mov.com
 .161sex.com
@@ -2023,6 +2025,7 @@
 .3playmedia.com
 .3utilities.com
 .3x-strapon.com
+.4gamers.com.tw
 .4everproxy.com
 .4kfreeporn.com
 .4musclemen.com
@@ -2353,6 +2356,7 @@
 .ally.com
 .anix.moe
 .ao79.com
+.aoe2.net
 .apkz.com
 .aple.com
 .arkm.com
@@ -2488,6 +2492,7 @@
 .ag800.com
 .agkmg.com
 .agvpn.com
+.agwmm.org
 .ah-me.com
 .ahajs.xyz
 .ahri8.com
@@ -3140,6 +3145,7 @@
 .ai-nudes.ai
 .ai-nudes.io
 .airbrake.io
+.airports.gl
 .akriluss.cl
 .aktual24.ro
 .aktualne.cz
@@ -4006,6 +4012,7 @@
 .acrogliano.com.ar
 .admissions.nic.in
 .afterclass.com.au
+.alldigital.com.br
 .amarylliss.idv.tw
 .aplus-tech.com.hk
 .appledaily.com.hk
@@ -4797,7 +4804,6 @@
 .bis.gov.in
 .bit.no.com
 .bmw.com.tw
-.bna.com.ar
 .bok.com.tw
 .btl.gov.il
 .bbci.co.uk
@@ -7625,6 +7631,7 @@
 .ctcwri.idv.tw
 .cuddle.idv.tw
 .cwbook.com.tw
+.catgirl.cloud
 .chongji.or.kr
 .coastfm.co.uk
 .coinbit.co.kr
@@ -7991,6 +7998,7 @@
 .cyberpower.com
 .czechboobs.com
 .cardiobasel.ch
+.cartoon-sex.tv
 .chatgptfree.ai
 .chinesehope.tv
 .chocoladovo.by
@@ -8081,7 +8089,6 @@
 .china-files.com
 .chinaaction.org
 .chinachange.org
-.chinamobile.com
 .chinareport.com
 .chinaresist.com
 .chinasource.org
@@ -8301,6 +8308,7 @@
 .cogentcapital.cn
 .comic18j-bubu.me
 .comic18j-codi.me
+.comic18j-lodo.cc
 .comic18j-yodo.cc
 .contrareplica.mx
 .conversations.im
@@ -8971,7 +8979,6 @@
 .darpa.mil
 .davpn.com
 .daxab.com
-.db393.com
 .db458.com
 .dbgjd.com
 .dc557.com
@@ -9045,6 +9052,7 @@
 .dpool.top
 .dporn.com
 .drgan.net
+.dryav.com
 .dsn00.com
 .dtdns.net
 .dtnpf.com
@@ -9073,6 +9081,7 @@
 .deinze.be
 .delano.lu
 .dicoba.in
+.dinofc.ro
 .diodio.io
 .disney.cn
 .diygod.me
@@ -9242,6 +9251,7 @@
 .dytt89.com
 .daituai.cc
 .danwang.co
+.daohang.co
 .dasilva.fr
 .decitre.fr
 .decodet.co
@@ -11310,6 +11320,7 @@
 .fucd.com
 .funp.com
 .futu.com
+.fuze.com
 .fvpn.com
 .fx77.com
 .fxcm.com
@@ -12073,7 +12084,6 @@
 .for-some.biz
 .formiche.net
 .formucal.com
-.formweft.com
 .forum-al.com
 .forum4hk.com
 .forumosa.com
@@ -12125,6 +12135,7 @@
 .fulidao2.com
 .fulidao4.com
 .fulltube.xxx
+.fun66996.com
 .fun88223.com
 .fun88369.com
 .fun88721.com
@@ -12272,6 +12283,7 @@
 .fivebooks.com
 .flash-cat.com
 .flcompres.com
+.flexiquiz.com
 .flexlinex.com
 .flightfox.com
 .flingster.com
@@ -13860,6 +13872,7 @@
 .goosevpn.com
 .goreflix.com
 .gosexpod.com
+.goshtube.com
 .gosimian.com
 .gosprout.org
 .got-game.org
@@ -14519,6 +14532,7 @@
 .gyalwarinpoche.com
 .gazetashqiptare.al
 .german-webproxy.de
+.giornalediarona.it
 .greenparkvillas.ro
 .gsclainmaculada.es
 .globalnewstv.com.tw
@@ -14615,7 +14629,6 @@
 .gloucesteradvocate.com.au
 .greatlakesadvocate.com.au
 .greaseball6eventual20.com
-.greatdepressioncooking.com
 .globalelectionsimulator.com
 .graveuniversalapologies.com
 .globalcybersecurityforum.com
@@ -15154,7 +15167,6 @@
 .hotgirl.tv
 .hotline.ua
 .hotporn.us
-.hottube.me
 .hstoday.us
 .huaxcxw.cn
 .hugoroy.eu
@@ -17707,7 +17719,6 @@
 .javopen.co
 .javseen.tv
 .jbtalks.cc
-.jc-doni.me
 .jinkela.pw
 .jmcomic.cc
 .jmcomic.me
@@ -19199,6 +19210,7 @@
 .logme.in
 .lontv.cc
 .luxup.ru
+.ld.com.mx
 .li.taipei
 .lrb.co.uk
 .lse.ac.uk
@@ -19360,6 +19372,7 @@
 .leolux.com
 .lepont.org
 .lesbea.com
+.lesi01.com
 .lesile.net
 .letou1.com
 .letou4.com
@@ -19558,6 +19571,7 @@
 .lanshiai.cc
 .lazymind.me
 .ldplayer.tw
+.ldsvip84.cc
 .leanwork.pt
 .ledong81.cc
 .lehmanns.ch
@@ -20489,6 +20503,7 @@
 .my03.com
 .myip.com
 .mylf.com
+.mzhy.org
 .madou.io
 .madou.la
 .madou.pw
@@ -21499,8 +21514,8 @@
 .mastodon.host
 .masutabe.info
 .meizhong.blog
+.mgscl771.link
 .mgscl772.link
-.mgscl775.link
 .moefuns1.work
 .morphium.info
 .mp3quack.live
@@ -21804,6 +21819,7 @@
 .mondomedia.com
 .monkeytype.com
 .monstercat.com
+.morizhenli.com
 .morningsun.org
 .mothersele.com
 .movie-rush.com
@@ -22942,6 +22958,7 @@
 .nflximg.net
 .nftscan.com
 .ngazete.com
+.ngensis.com
 .nghmaty.com
 .nghmaty.net
 .nhentai.biz
@@ -23148,6 +23165,7 @@
 .netcentro.pt
 .nettaktiv.no
 .nettoyeur.tk
+.netvoktun.is
 .neuronica.it
 .newsclick.in
 .newsdetox.ca
@@ -23516,6 +23534,7 @@
 .newstracklive.com
 .nexitallysafe.com
 .nguyentandung.org
+.nihaostranger.com
 .nntisixsixsix.com
 .nobeijing2022.org
 .nolimitdronez.com
@@ -25302,6 +25321,7 @@
 .pornworld.to
 .postimees.ee
 .president.ir
+.president.jp
 .pressplay.cc
 .primadoll.jp
 .privatvpn.se
@@ -26896,7 +26916,6 @@
 .r34porn.net
 .ra4wvpn.com
 .rafatux.com
-.railway.app
 .raise88.com
 .rakuten.net
 .rampton.com
@@ -26913,6 +26932,7 @@
 .rdrtech.com
 .re-file.com
 .reabble.com
+.reactjs.org
 .readmoo.com
 .realsrv.com
 .recmata.net
@@ -27179,6 +27199,7 @@
 .reuters.com.cn
 .radio-uk.co.uk
 .rhodesia.me.uk
+.renminbao.info
 .robinfilm.info
 .rocknroar.news
 .runoutfor.life
@@ -28606,6 +28627,7 @@
 .saltwire.com
 .sambhota.org
 .sammyboy.com
+.samobler.com
 .sandelin.org
 .sashanet.net
 .satsangh.org
@@ -29050,6 +29072,7 @@
 .sixthtone.com
 .skillfeed.com
 .skladchik.com
+.slaclouds.com
 .slinkyman.net
 .slowerssr.com
 .slushpool.com
@@ -29454,6 +29477,7 @@
 .sinotech.com.tw
 .sinotech.org.tw
 .sixflags.com.mx
+.smallway.com.tw
 .speakout.com.ar
 .standard.net.au
 .stockpro.com.ar
@@ -36114,6 +36138,7 @@
 .yt.be
 .yu.al
 .ym.com
+.yu.dev
 .yv.com
 .yao.cl
 .yc6.ai
@@ -36202,6 +36227,7 @@
 .ytmp3.cc
 .ytmp3.is
 .yunex.io
+.yunfk.cc
 .yunwu.ai
 .yuyan.co
 .ytn.co.kr
@@ -36742,6 +36768,7 @@
 .yesdesign.com.tw
 .youtheart.org.hk
 .youthwant.com.tw
+.yonhapnews.co.kr
 .yeahteentube.com
 .yespornclips.com
 .yinsiduanxin.com
@@ -37020,6 +37047,7 @@
 .zsrhao.com
 .zthots.com
 .zulily.com
+.zunomc.com
 .zuzazu.com
 .zxfast.com
 .zxkjio.com
