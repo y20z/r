@@ -1,14 +1,13 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-26 06:13:31
+# UPDATED: 2026-12-27 07:53:53
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 6507
+# DOMAIN-SUFFIX: 6506
 # DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
 # GEOIP: 2
-# ADDED: 2
-# TOTAL: 6591 (geoip:2条 + 自定义:99条 + v2fly:6317条 + acl4ssr:173条)
+# TOTAL: 6590 (geoip:2条 + 自定义:98条 + v2fly:6317条 + acl4ssr:173条)
 
 api.blipsandchitz.me
 cn.download.nvidia.com
@@ -487,7 +486,6 @@ xtratime.qcomgeo2.com
 .ajkimg.com
 .aka815.net
 .akadns.net
-.akamai.net
 .ali213.net
 .aliapp.org
 .alicdn.com
