@@ -1,0 +1,69 @@
+name: parser.yml
+
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: parser
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      # 检出 R 仓库。
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # 下载解析器并检查文件变化。
+      - name: Download parser
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          FILE="parser.js"
+          URL="https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js"
+
+          TMP="$(mktemp)"
+          trap 'rm -f "$TMP"' EXIT
+
+          curl -fLsS --retry 3 --retry-delay 2 "$URL" -o "$TMP"
+
+          if [[ ! -s "$TMP" ]]; then
+            echo "::error::下载文件为空"
+            exit 1
+          fi
+
+          if [[ -f "$FILE" ]] && cmp -s "$TMP" "$FILE"; then
+            echo "文件没有变化，跳过提交。"
+            exit 0
+          fi
+
+          install -m 644 "$TMP" "$FILE"
+
+      # 仅提交解析器文件。
+      - name: Commit and push
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ -z "$(git status --porcelain -- parser.js)" ]]; then
+            echo "没有文件变化，跳过提交。"
+            exit 0
+          fi
+
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+
+          git add -- parser.js
+          git commit -m "Update parser.js"
+          git push origin main
