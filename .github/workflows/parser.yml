@@ -18,6 +18,10 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      # R 仓库使用 SHA-256 对象格式，确保 Checkout 初始化时保持一致。
+      - name: Configure Git
+        run: git config --global init.defaultObjectFormat sha256
+
       # 检出 R 仓库。
       - name: Checkout
         uses: actions/checkout@v4
