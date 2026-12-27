@@ -1,13 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-27 07:53:53
+# UPDATED: 2026-12-28 07:10:15
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37287
+# DOMAIN-SUFFIX: 37304
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 13
 # IP-CIDR6: 6
 # IP-ASN: 5
-# TOTAL: 37381 (自定义:124条 + greatfire:35872条 + gfwlist:1371条 + telegram:14条)
+# ADDED: 43
+# REMOVED: 26
+# TOTAL: 37398 (自定义:124条 + greatfire:35889条 + gfwlist:1371条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -423,6 +425,7 @@
 .2012.com
 .2015.xxx
 .2018.com
+.2026.com
 .2047.one
 .2325.top
 .2379.com
@@ -679,7 +682,6 @@
 .94gpt.com
 .94ing.net
 .96-96.com
-.96dhf.com
 .96t23.com
 .96vpn.com
 .98-xj.com
@@ -991,6 +993,7 @@
 .18kami.com
 .18kami.vip
 .18luck.com
+.18porn.com
 .18tube.xxx
 .18comic.cc
 .18comic.me
@@ -1561,6 +1564,7 @@
 .118book.com
 .123video.nl
 .126-wss.com
+.136sihu.com
 .141tube.com
 .148apps.com
 .163-wss.com
@@ -2579,7 +2583,6 @@
 .axios.com
 .axvpn.com
 .azbit.com
-.azure.com
 .azvpn.com
 .azxdf.com
 .aa1122.ws
@@ -2715,6 +2718,7 @@
 .agemys.com
 .agemys.net
 .ahadns.net
+.ahagad.com
 .aheapi.com
 .ahmovs.com
 .aibtba.com
@@ -3758,7 +3762,6 @@
 .ad-hoc-news.de
 .aftenposten.no
 .alexpescaru.ro
-.androidlist.jp
 .antenneunna.de
 .antoniomata.es
 .apostolisch.nl
@@ -3950,6 +3953,7 @@
 .alqurankarim.net
 .alteredgamer.com
 .amanacapital.com
+.amateuralbum.net
 .amateurseite.com
 .americafirst.com
 .americanidol.com
@@ -5494,7 +5498,6 @@
 .bulktube.com
 .bunbunhk.com
 .bunnycdn.com
-.burberry.com
 .busayari.com
 .bustybus.com
 .buyu0011.com
@@ -6609,7 +6612,6 @@
 .cc63.net
 .cchr.org
 .ccim.org
-.cclw.net
 .ccue.com
 .ccyy.com
 .cd43.com
@@ -7603,6 +7605,7 @@
 .codeshare.io
 .coffeecat.ai
 .colorloop.ai
+.concordia.ca
 .coolmaker.ru
 .cordcloud.co
 .cordcloud.me
@@ -9003,6 +9006,8 @@
 .dec22.com
 .dec23.com
 .dec24.com
+.dec26.com
+.dec27.com
 .deeps.net
 .deggo.fyi
 .delem.com
@@ -9775,6 +9780,8 @@
 .december22.com
 .december23.com
 .december24.com
+.december26.com
+.december27.com
 .definebabe.com
 .deflowered.net
 .derpibooru.org
@@ -9972,6 +9979,7 @@
 .desixxxtube2.com
 .devdiscourse.com
 .dhakatribune.com
+.dianhuachina.com
 .dickexplorer.com
 .digitalvajra.com
 .directcpmfwr.com
@@ -11062,6 +11070,7 @@
 .eromanga-time.com
 .eromanga-yoru.com
 .erotic-hentai.com
+.erotikexpress.com
 .escortbabylon.net
 .escortforumit.xxx
 .eternaldesire.com
@@ -11153,6 +11162,7 @@
 .euonlinepractice.com
 .eurogirlsongirls.com
 .europe-solidaire.org
+.evergreenlincoln.com
 .everydayfeminism.com
 .evokedevelopment.com
 .expressvpnrouter.com
@@ -11887,7 +11897,7 @@
 .fucking.com
 .fuckyou.com
 .fuhuijt.com
-.fuhuiso.com
+.fujikon.com
 .fulione.com
 .fullrss.net
 .fullssh.com
@@ -11918,7 +11928,6 @@
 .fxcmhub.com
 .fxcmmkt.com
 .fxcmpro.com
-.fxcmzhs.com
 .fyqhome.com
 .fyzhuji.com
 .facebook.at
@@ -12252,9 +12261,7 @@
 .fengjiayu.com
 .fewmovies.com
 .fh-jituan.com
-.fhgroupcn.com
 .fhjt-apac.com
-.fhstation.com
 .fibogroup.com
 .fickinger.net
 .figprayer.com
@@ -12349,7 +12356,6 @@
 .fuckedgay.xxx
 .fuckhdsex.com
 .fuckosaur.com
-.fuhui-net.com
 .fuhui-zhs.com
 .fuhuiapac.com
 .fuhuiasia.com
@@ -12369,7 +12375,6 @@
 .fuyinfood.com
 .fx168news.com
 .fxcm-asia.com
-.fxcm-info.com
 .fxtrading.com
 .fyb-aff01.com
 .family-sex.me
@@ -12452,8 +12457,6 @@
 .fhasiacorp.com
 .fhglobalcn.com
 .fhgroup-cn.com
-.fhgroupzhs.com
-.fhjituancn.com
 .film2movie.biz
 .filmeporno.xxx
 .filtercams.com
@@ -12505,10 +12508,8 @@
 .fuckysucky.com
 .fuhui-apac.com
 .fuhui-info.com
-.fuhuitouzi.com
 .fuhuitrade.com
 .fuhuiwexin.com
-.fuhuizhihu.com
 .fuliba2021.net
 .fuliba2022.net
 .fulidao168.com
@@ -12585,7 +12586,6 @@
 .fhasiagroup.com
 .fhgroup-chn.com
 .fhjituan-zh.com
-.fhjituanzhs.com
 .fhjt-global.com
 .fifthdomain.com
 .filedropper.com
@@ -12748,7 +12748,6 @@
 .fuckgaysboys.com
 .fuckteamfive.com
 .fuhui-global.com
-.fuhui-trader.com
 .fuhui-wechat.com
 .fuhuiapac-zh.com
 .fuhuiasia-zh.com
@@ -12991,6 +12990,7 @@
 .filipinasexvideos.net
 .filmschoolrejects.com
 .firstbusinessnews.com
+.fisherinvestments.com
 .forbestravelguide.com
 .freedom-from-fear.org
 .freedomcollection.org
@@ -13551,6 +13551,7 @@
 .gplane.win
 .grab4k.com
 .grindr.com
+.gritus.com
 .grjjlt.com
 .grotal.com
 .grunge.com
@@ -13922,6 +13923,7 @@
 .goodnight.io
 .goodtvusa.tv
 .gptonline.ai
+.gr8people.eu
 .greyhurst.ca
 .gutenberg.us
 .gymglinde.de
@@ -14119,6 +14121,7 @@
 .gayfuckhub.com
 .gaymenring.com
 .gaypornsky.com
+.gayrevenge.com
 .gayteenshd.com
 .gayxxxperv.com
 .gbbcouncil.org
@@ -14952,6 +14955,7 @@
 .hanime.tv
 .haptic.al
 .haruhi.fr
+.harvey.ai
 .hbubli.cc
 .hdarea.co
 .hdblog.it
@@ -15112,6 +15116,7 @@
 .hqbutt.com
 .hqfukc.com
 .hqg888.com
+.hqporn.xxx
 .hqseek.com
 .hqtube.xxx
 .hqxnxx.com
@@ -17510,6 +17515,7 @@
 .jbo13.com
 .jbo26.com
 .jbo27.com
+.jbo43.com
 .jbo53.com
 .jbo84.com
 .jbo86.com
@@ -17640,6 +17646,7 @@
 .javmoo.net
 .javnow.com
 .javout.net
+.javpee.com
 .javpop.com
 .javsee.bar
 .javsee.bid
@@ -19741,6 +19748,7 @@
 .ldmedia81.tv
 .ledong931.cc
 .ledong933.cc
+.ledong934.cc
 .ledong973.cc
 .ledong989.cc
 .legalporn.am
@@ -20541,6 +20549,7 @@
 .mojie.me
 .mojie.nl
 .mojie.pw
+.mojie.ws
 .moooi.jp
 .moptt.tw
 .movim.eu
@@ -20735,7 +20744,6 @@
 .mycima.co
 .myfans.jp
 .mykath.de
-.mynavi.jp
 .mypets.ws
 .mypron.tv
 .mywife.cc
@@ -21374,7 +21382,6 @@
 .missav01.com
 .missavtv.com
 .missdeer.com
-.missfuli.com
 .missyusa.com
 .missz111.vip
 .mitao123.com
@@ -21550,6 +21557,7 @@
 .manhuabei.com
 .manhuagui.com
 .manhuatai.net
+.mannasoda.com
 .mansion88.com
 .mansurfer.com
 .mapillary.com
@@ -21681,7 +21689,6 @@
 .myporngay.com
 .mypornvid.fun
 .myproxies.org
-.myshopify.com
 .mysinchew.com
 .mysterium.net
 .mytempsms.com
@@ -21805,6 +21812,7 @@
 .mingpaotor.com
 .minnano-av.com
 .missoulian.com
+.mitchleung.com
 .mmm-office.com
 .moeli-desu.com
 .momentsapp.com
@@ -22549,6 +22557,7 @@
 .nxgx.com
 .nyaa.net
 .naapk.cc
+.narod.ru
 .naver.jp
 .netme.cc
 .nevao.ir
@@ -24768,7 +24777,6 @@
 .probit.com
 .pronto.com
 .prosci.com
-.proxpn.biz
 .proxpn.com
 .proxy6.net
 .proxyb.com
@@ -24995,6 +25003,7 @@
 .pornohd.sex
 .pornoid.com
 .pornoxo.com
+.pornoyo.com
 .pornpaw.com
 .pornpin.com
 .pornrox.com
@@ -25428,6 +25437,7 @@
 .porn-star.com
 .porn-tube.cam
 .porn18sex.com
+.porn4days.com
 .pornaroma.com
 .pornative.com
 .pornblade.com
@@ -26304,6 +26314,7 @@
 .plotioglobal-group.com
 .pornvideogalleries.com
 .presentdangerchina.org
+.probeinternational.org
 .programthinkmirror.com
 .programthinkmirror.xyz
 .proxyserverprivacy.com
@@ -27384,6 +27395,7 @@
 .religionnews.com
 .renyurenquan.org
 .resellerclub.com
+.resitpasadis.com
 .reutersmedia.net
 .revistamacau.com
 .rhumdefrance.com
@@ -27816,6 +27828,7 @@
 .sabre.com
 .sacks.com
 .safew.org
+.sag88.com
 .sakya.org
 .salah.com
 .salve.edu
@@ -28124,6 +28137,7 @@
 .shakfu.com
 .shapes.inc
 .sheets.new
+.sheetz.com
 .shenhe.org
 .sherig.org
 .shiatv.net
@@ -28363,6 +28377,7 @@
 .savevid.com
 .sayloai.com
 .saymove.com
+.sbfa111.com
 .sbhnews.com
 .sbicard.com
 .sbnlife.com
@@ -28794,6 +28809,7 @@
 .spruceit.com
 .spxx-map.net
 .spxxmaps.com
+.squirted.com
 .sshocean.com
 .ssrcloud.com
 .ssrocket.com
@@ -29485,6 +29501,7 @@
 .szetowah.org.hk
 .shufersal.co.il
 .softether.co.jp
+.sonymusic.co.jp
 .spectator.co.uk
 .starbucks.co.kr
 .s3p0z4y6h6.shop
@@ -31388,7 +31405,6 @@
 .tuoitrevn.es
 .turntable.fm
 .tutifruta.pt
-.taiwan.net.tw
 .taolin.com.tw
 .techhi.com.tw
 .tensun.com.tw
@@ -31401,6 +31417,7 @@
 .tpehoc.org.tw
 .tplaza.com.au
 .tpuser.idv.tw
+.trclab.com.tw
 .ttbnba.org.tw
 .tvking.com.tw
 .tvmost.com.hk
@@ -31971,6 +31988,7 @@
 .tradenation.com
 .tradingview.com
 .traffichaus.com
+.trailofbits.com
 .trannyclips.com
 .trannydemon.net
 .tree-nation.com
@@ -33001,6 +33019,7 @@
 .uyghur-j.org
 .uyghuraa.org
 .uygurlar.org
+.uyoutube.com
 .uhrsachen.ch
 .ultrasurf.us
 .unblocked.in
@@ -33240,6 +33259,7 @@
 .uyghurensemble.co.uk
 .unblockfirewall.info
 .ultimamarkets-vi.net
+.unblockedyoutube.com
 .unblockfreeproxy.com
 .uncensoredsearch.com
 .union-communiste.org
@@ -34392,7 +34412,6 @@
 .wiksa.com
 .willw.net
 .windy.com
-.wired.com
 .wiz69.com
 .wjads.com
 .wjvpn.com
@@ -35128,7 +35147,6 @@
 .websiteproxy.net
 .websitepulse.com
 .webssearches.com
-.webtopicture.com
 .weijingsheng.org
 .weinidaohang.com
 .wellsofgrace.com
@@ -35501,6 +35519,7 @@
 .xlsmh.com
 .xmail.net
 .xmeat.com
+.xmrth.net
 .xmvpn.com
 .xnhub.com
 .xnxx2.com
@@ -35588,6 +35607,7 @@
 .xfse10.com
 .xh0016.com
 .xh0018.com
+.xh0027.com
 .xh0678.com
 .xh0777.com
 .xh1789.com
@@ -36229,7 +36249,6 @@
 .yunwu.ai
 .yuyan.co
 .ytn.co.kr
-.y1108.vip
 .y1879.com
 .y3301.com
 .y5090.com
@@ -36724,6 +36743,7 @@
 .yuchengfei.com
 .yvesgeleyn.com
 .yamagata-np.jp
+.yasyadong05.tv
 .yifytorrent.co
 .yachtcpm.com.ar
 .youthele.com.tw
@@ -37009,7 +37029,6 @@
 .zeenov.com
 .zegeba.com
 .zencdn.net
-.zeniex.com
 .zentek.net
 .zenvpn.com
 .zenvpn.net
