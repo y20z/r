@@ -6,36 +6,39 @@
 
 const SEP = "-----------------------------------";
 const CN_COUNTRY = { 中华民国: "台湾", 中華民國: "台湾", 中国: "" };
-const isZh = s => /[\u4E00-\u9FA5]/.test(s || "");
+
+const hasCJK = s => /[\u4E00-\u9FA5]/.test(s || "");
 
 // 国家码 → 国旗（Regional Indicator 偏移 0x1F1A5），台湾旗显示为中国旗
 function flagOf(cc) {
   if (!cc) return "";
-  const f = String.fromCodePoint(...[...cc.toUpperCase()].map(c => 0x1f1a5 + c.charCodeAt(0)));
-  return f === "🇹🇼" ? "🇨🇳" : f;
+  const flag = String.fromCodePoint(...[...cc.toUpperCase()].map(c => 0x1f1a5 + c.charCodeAt(0)));
+  return flag === "🇹🇼" ? "🇨🇳" : flag;
 }
 
-// 过滤空值并去重后拼接
-const uniqJoin = (parts, sep = " ") => [...new Set(parts.filter(Boolean))].join(sep);
+// 仅保留含中文且不含 " or " 的地名
+function cnPart(s) {
+  return s && hasCJK(s) && !/ or /.test(s) ? s : "";
+}
 
-// 地名：中文为 国家 + 地区 + 城市（去掉非中文和含 " or " 的脏数据）；英文按 20 字符上限逐级降级
-function place(d, zh) {
-  if (zh) {
-    const country = d.country in CN_COUNTRY ? CN_COUNTRY[d.country] : d.country;
-    const pick = s => (isZh(s) && !/ or /.test(s) ? s : "");
-    return uniqJoin([country, uniqJoin([pick(d.regionName), pick(d.city)])]);
-  }
-  const options = [
-    [d.country, d.regionName, d.city],
-    [d.country, d.regionName],
-    [d.country, d.city],
-    [d.country],
-  ];
+// 中文地名：国家 + 地区 + 城市，地区与城市相同时只保留一个
+function cnPlace(d) {
+  const country = d.country in CN_COUNTRY ? CN_COUNTRY[d.country] : d.country;
+  const region = cnPart(d.regionName);
+  const city = cnPart(d.city);
+  const sub = region === city ? region : [region, city].filter(Boolean).join(" ");
+  return [country, sub].filter(Boolean).join(" ");
+}
+
+// 英文地名：依次尝试完整、去城市、去地区、仅国家，取第一个不超过 20 字符的结果
+function enPlace(d) {
+  const c = d.country || "", r = d.regionName || "", ci = d.city || "";
+  const options = [[c, r, ci], [c, r], [c, ci], [c]];
   for (const parts of options) {
-    const s = uniqJoin(parts);
-    if (s.length <= 20) return s;
+    const uniq = [...new Set(parts.filter(Boolean))];
+    if (uniq.join("").length <= 20) return uniq.join(" ");
   }
-  return d.country || "";
+  return c;
 }
 
 // 中文标题截断：超过 10 字符时，在前 9 字符内取最后一个空格处断开，否则硬截断
@@ -48,14 +51,15 @@ function clipTitle(s) {
 
 // 副标题：时区 · AS号 · IP，超过 36 字符时依次省略时区的名称或前缀
 function subtitleOf(tz, asn, ip) {
-  const tail = uniqJoin([asn, ip], " · ");
+  const tail = [asn, ip].filter(Boolean).join(" · ");
+  const full = [tz, tail].filter(Boolean).join(" · ");
+  if (full.length <= 36) return full;
   const i = tz.lastIndexOf("/");
-  const candidates = i < 0 ? [tz] : [tz, tz.slice(i + 1), tz.slice(0, i)];
-  for (const t of candidates) {
-    const s = uniqJoin([t, tail], " · ");
-    if (s.length <= 36) return s;
-  }
-  return tail;
+  if (i < 0) return tail;
+  const name = `${tz.slice(i + 1)} · ${tail}`;
+  if (name.length <= 36) return name;
+  const prefix = `${tz.slice(0, i)} · ${tail}`;
+  return prefix.length <= 36 ? prefix : tail;
 }
 
 function main() {
@@ -76,21 +80,36 @@ function main() {
     });
   }
 
-  const zh = isZh(d.country);
-  const p = place(d, zh);
+  const zh = hasCJK(d.country);
+  const flag = flagOf(d.countryCode);
   const tz = (d.timezone || "").replace(/[_-]/g, " ");
   const asn = (d.as || "").split(" ")[0];
-  const coords = zh
-    ? `经度:${d.lon}  纬度:${d.lat}`
-    : `Longitude:${d.lon}  Latitude:${d.lat}`;
+  const isp = [...new Set([d.isp, d.org].filter(Boolean))].join("\n\n");
 
+  if (zh) {
+    const place = cnPlace(d);
+    return $done({
+      title: `${flag} ${clipTitle(place)}`.trim(),
+      subtitle: subtitleOf(tz, asn, d.query),
+      ip: d.query,
+      description: [
+        SEP, place, d.timezone, d.query,
+        `经度:${d.lon}  纬度:${d.lat}`,
+        isp,
+      ].filter(Boolean).join("\n\n"),
+    });
+  }
+
+  const place = enPlace(d);
   $done({
-    title: `${flagOf(d.countryCode)} ${zh ? clipTitle(p) : p}`.trim(),
+    title: `${flag} ${place}`.trim(),
     subtitle: subtitleOf(tz, asn, d.query),
     ip: d.query,
-    description: [SEP, p, d.timezone, d.query, coords, uniqJoin([d.isp, d.org], "\n\n")]
-      .filter(Boolean)
-      .join("\n\n"),
+    description: [
+      SEP, place, d.timezone, d.query,
+      `Longitude:${d.lon}  Latitude:${d.lat}`,
+      isp,
+    ].filter(Boolean).join("\n\n"),
   });
 }
 
