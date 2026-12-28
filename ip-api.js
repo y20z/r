@@ -17,22 +17,17 @@ function flagOf(cc) {
   return flag === "🇹🇼" ? "🇨🇳" : flag;
 }
 
-// 仅保留含中文且不含 " or " 的地名
-function cnPart(s) {
-  return s && hasCJK(s) && !/ or /.test(s) ? s : "";
-}
+// 根据语言生成地名，保留原有中文过滤和英文候选顺序
+function placeOf(d, zh) {
+  if (zh) {
+    const country = d.country in CN_COUNTRY ? CN_COUNTRY[d.country] : d.country;
+    const clean = s => s && hasCJK(s) && !/ or /.test(s) ? s : "";
+    const region = clean(d.regionName);
+    const city = clean(d.city);
+    const sub = region === city ? region : [region, city].filter(Boolean).join(" ");
+    return [country, sub].filter(Boolean).join(" ");
+  }
 
-// 中文地名：国家 + 地区 + 城市，地区与城市相同时只保留一个
-function cnPlace(d) {
-  const country = d.country in CN_COUNTRY ? CN_COUNTRY[d.country] : d.country;
-  const region = cnPart(d.regionName);
-  const city = cnPart(d.city);
-  const sub = region === city ? region : [region, city].filter(Boolean).join(" ");
-  return [country, sub].filter(Boolean).join(" ");
-}
-
-// 英文地名：依次尝试完整、去城市、去地区、仅国家，取第一个不超过 20 字符的结果
-function enPlace(d) {
   const c = d.country || "", r = d.regionName || "", ci = d.city || "";
   const options = [[c, r, ci], [c, r], [c, ci], [c]];
   for (const parts of options) {
@@ -83,12 +78,12 @@ function main() {
 
   const zh = hasCJK(d.country);
   const flag = flagOf(d.countryCode);
+  const place = placeOf(d, zh);
   const tz = (d.timezone || "").replace(/[_-]/g, " ");
   const asn = (d.as || "").split(" ")[0];
   const isp = [...new Set([d.isp, d.org].filter(Boolean))].join("\n\n");
 
   if (zh) {
-    const place = cnPlace(d);
     return $done({
       title: `${flag} ${clipTitle(place)}`.trim(),
       subtitle: subtitleOf(tz, asn, d.query),
@@ -101,7 +96,6 @@ function main() {
     });
   }
 
-  const place = enPlace(d);
   $done({
     title: `${flag} ${place}`.trim(),
     subtitle: subtitleOf(tz, asn, d.query),
