@@ -1,15 +1,14 @@
 # NAME: direct.txt
-# UPDATED: 2026-12-30 12:23:16
+# UPDATED: 2026-12-30 15:04:43
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 6525
+# DOMAIN-SUFFIX: 6526
 # DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
 # GEOIP: 2
-# ADDED: 20
-# REMOVED: 1
-# TOTAL: 6609 (geoip:2条 + 自定义:97条 + v2fly:6337条 + acl4ssr:173条)
+# ADDED: 1
+# TOTAL: 6610 (geoip:2条 + 自定义:98条 + v2fly:6337条 + acl4ssr:173条)
 
 DOMAIN,api.blipsandchitz.me
 DOMAIN,cn.download.nvidia.com
@@ -635,6 +634,7 @@ DOMAIN-SUFFIX,allawnofs.com
 DOMAIN-SUFFIX,alloyteam.com
 DOMAIN-SUFFIX,anhuinews.com
 DOMAIN-SUFFIX,anytocopy.com
+DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,arknights.com
