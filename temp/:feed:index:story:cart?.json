@@ -1,0 +1,246 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "ads": [
+      {
+        "request_id": "1798560576076q10a88a85a189q9689",
+        "index": 1,
+        "cm_mark": 3,
+        "ad_info": {
+          "creative_id": 1239299863091355648,
+          "card_type": 22,
+          "creative_content": {
+            "title": "米家【发布会同款】小米扫旋牙刷Max【新年礼物】专利*扫旋一体清洁AI智能齿面识别3种功效刷头",
+            "video_id": 117845715521357,
+            "image_url": "https://i0.hdslb.com/bfs/mall/mall/de/f0/02407b5c1635dce2e3e73d604b33b9d2.jpg",
+            "url": "https://union-click.jd.com/jdc?p=JF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8\u0026e=163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689"
+          },
+          "ad_cb": "CAAQABiAwIDujJW4mREgACgAMOWMKzjNKUIfMTc5ODU2MDU3NjA3NnExMGE4OGE4NWExODlxOTY4OUjM5MGUrDRSBuaip+W3nloG5bm/6KW/YgbkuK3lm71o////////////AXD///////////8BeICAgICwLoABDIgBAJIBDzIyMi4yMTcuMjEyLjI0M6ABALIBILMHF7P/nIUgXC8prXwRuTO0yyFduLF/yuEmYCp+AqZjugH1BWh0dHBzOi8vdW5pb24tY2xpY2suamQuY29tL2pkYz9wPUpGOEJBZThKSzFvbFdBTUdWMXRlREVNU0FWOElHbG9RV1FFQ1ZscFlERXduUnpCUVJRUWxCRU5IRlJ4V0ZsVk1XekJlVEE5S1FsMVhTd3dEVkZWUFJqdFVCQUpRQVZzTUZnUVpCRDlyWmlsLWV5SkNIbUJGSFQ0RWZCOFhWemhjVWp0TUtWSUNBQWtKYlNVVkJtNVhSVjBWS1ZCcEVqNHZDVXBoQ2ljZlcxZGhKSFpuSUMwdVZqOXVmd2w4YUNoTEpYTmxMVHdFZkVsaGNXWnZlUUZwR1hGSkx5d19RVGRjZHcwQmZ6OW1JUVJpSmxjLWFoRmtYQnNLWkN4dVBtMUJJaWMxV3o5MFNpOThjaTlOTlZsbUp6NFZmeXQtV2dkQmVUNURCWEZoSndBcVlSbC1keHhfV0MxeEtSSUFJVzR2ZWg1MWRCbGhlRDUxWG5JSFZBNFdhRGhfZUJwb0YxY2xYUUlGWFZ0ZkNVTWZBbDhJR2xvVVZBUUxYRjlZT0hzWEJsOUtkWS1VNDlDQzFvdlVrNXlzbGoxSldVZkJfN2JVN09OdENrb1dCbThJRTFJZFhUWUNVbFpVQ0VNZUIyOExHVklRYlFZS1VHNHUzdEdfMXVTcnctcXRpWTZNZ1A3bU9Ic25BRjg0R0ZvWFhRSUVVbHRmRENVU0EyNEpFMTBWV2dNRk9seGRDVW9YQTJrS0UxMGxYUVV5VjI0RFprb1FVenNMU1E4Vk0xcEtWeGdWU2s0VmJXOEpHVk1TVkE0QlZXNWZDVW9WQVY4NEt5OXBPRUIwTkNjS1N5MVFTZzlSYnc4VkNWRldIVDRFZkI4WFZ6aGNmalVYV0FkZENsaGRmQjE4UlE5NkdscGpWRTR5VVc1YkNrMG5BbDgmZT0xNjM3MTA0MThfQlYxdzdTTXpCRWsxXzE3OTg1NjA1NzYwNzZxMTBhODhhODVhMTg5cTk2ODnCAQDSAQDYAfMC4AEA6AEA8AHNnozA4eUagAIAiALauZQFuAIAwAIA0AIA2AIA6gIA8AIA+AKUwgGIAwKSAwCoA7GZkN+mAbADALgDAMIDDEJWMXc3U016QkVrMcgDn40G0gPeAXsiMSI6IjEyMzkyOTk4NjMwOTEzNTU2NDgiLCIyIjoiNzA2MTQ5IiwiMyI6IjcwNjE0OSIsIjYiOiI3MDYxNDlfMjQ4NTIiLCI3IjoiMTE3ODQ1NzE1NTIxMzU3IiwiOCI6IjEwODIwODI2IiwiMTIiOiI1MzI1IiwiMTMiOiIxMTUzMzQ0IiwiMTQiOiIwIiwiMTUiOiIwIiwiMTYiOiIxMTUzMzQ0XzI0ODUyIiwiMTciOiI1MzI0IiwiMjUiOiI2MjEiLCIyNiI6IjYyNiIsIjI3IjoiMjQ4NTIifeADAOgDAPADAPoDA3VnY4IEQmF2X2lkOjExNzg0NTcxNTUyMTM1NyxjX2lkOjQ0NzU5NzgwNTI5LHVwX21pZDowLGJ2X2lkOkJWMXc3U016QkVrMZgEAKAEAKoEBAgAEASwBADiBMcCNTYueyJwc0lkIjoxNzU3MzYsInYyIjoiQVJ0OTllTkdxcnlwRVgyV0FITWhJRnFPR2dNVVMwVUZIM0hnMXZMZHlrUHc4dnBRQzE1MG1BTWVpY1Fad0F0cjJNZU5Qd1pxTHZuVF9UZ2lTdUlmTUk2RklHVlZ4YlBKMGlDc283LUVxRUgydE14MHJlTzVtOGtldzdRNC1obFhUbTdiZkhKQkktQUMyM2JLQXhFUUp3ZlVoQ2tTRkdLWk11YjcxT3pZREZVcjJzZ2R2X2Jnclp3NW9UaGdCY053UjloLTN4R2NFWVNXX2FiOWxTQnhZZHdob0pUSWE5M3ZEUzBfMGNiTU9ETEIifTs2My57InBzSWQiOjE3NTQ4OCwidjIiOiJIWkRSIn07NzAueyJwc0lkIjoxNTU5NTgsInYyIjoiSVJLNDdIVSJ98AQAkAWABJAFgQiQBYUCkAWOApAFmAKQBZoCkAWdApAFngKQBSiQBasEkAWtApAFrwSQBbAEkAWxBJAFsgSQBTOQBbMCkAW3ApAFuASQBcACkAXCApAFQ5AFwwKQBcUCkAVIkAVJkAXLApAFzAKQBc4CkAXTApAF1gKQBdgCkAXZApAF2gKQBdwCkAVekAXfApAFYpAF5QSQBfACkAVykAX1ApAF+wKQBf8CkAWEAZAFhgGQBYYDkAWGB5AFiAGQBYkBkAWNA5AFkgOQBZMHkAWUA5AFmAOQBZkDkAWaA5AFmwOQBZwDkAWgA5AFoQOQBaERkAWiA5AFpAOQBaUDkAWnA5AFrAGQBbADkAWxAZAFsQOQBbMBkAW0AZAFwAOQBcEDkAXEA5AFxgWQBcgBkAXNA5AF0AGQBdEBkAXSEZAF0wOQBdQBkAXUB5AF1wGQBdcDkAXYAZAF5QOQBegBkAXoA5AF6gOQBesDkAXvBZAF8QGQBfIDkAX1A5AF9wOQBfgDkAX7EZAF/wOgBc2ejMDh5RrIBQPSBQDgBQPABgA=",
+          "is_ad": true,
+          "cm_mark": 3,
+          "extra": {
+            "use_ad_web_v2": true,
+            "show_urls": [],
+            "click_urls": [],
+            "show_1s_urls": [],
+            "open_whitelist": [
+              "openapp.jdmobile"
+            ],
+            "card": {
+              "card_type": 22,
+              "title": "米家【发布会同款】小米扫旋牙刷Max【新年礼物】专利*扫旋一体清洁AI智能齿面识别3种功效刷头",
+              "covers": [
+                {
+                  "url": "https://i0.hdslb.com/bfs/mall/mall/de/f0/02407b5c1635dce2e3e73d604b33b9d2.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/904f36103997db337491cfb95a3c6925.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/ccc8a5eb9b8a12453831f1d3458cd626.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/c099b125abbd20d44da8d2396ff51b8e.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/886aa29d4ce5d78d2109d25c8ffb0407.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/f080b04d1ff1eb2e4258e412ecd4605a.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                },
+                {
+                  "url": "https://i0.hdslb.com/bfs/sycp/component/202612/c91e62ad772c1942f1116f516a5b5676.jpg",
+                  "loop": 0,
+                  "image_height": 400,
+                  "image_width": 400,
+                  "gif_tag_show": false
+                }
+              ],
+              "jump_url": "https://union-click.jd.com/jdc?p=JF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8\u0026e=163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689",
+              "desc": "",
+              "button": {
+                "type": 2,
+                "text": "前往京东",
+                "jump_url": "openapp.jdmobile://virtual?params=%7B%22category%22%3A%22jump%22%2C%22des%22%3A%22m%22%2C%22url%22%3A%22https%3A%2F%2Funion-click.jd.com%2Fjdc%3Fp%3DJF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8%26e%3D163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689%22%2C%22unionSource%22%3A%22Bzhan%22%2C%22keplerID%22%3A%22jd20200428bilibili%22%2C%22keplerFrom%22%3A%221%22%7D",
+                "btn_delay_time": 0,
+                "story_arrow": false,
+                "show_game_custom_text": false
+              },
+              "callup_url": "openapp.jdmobile://virtual?params=%7B%22category%22%3A%22jump%22%2C%22des%22%3A%22m%22%2C%22url%22%3A%22https%3A%2F%2Funion-click.jd.com%2Fjdc%3Fp%3DJF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8%26e%3D163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689%22%2C%22unionSource%22%3A%22Bzhan%22%2C%22keplerID%22%3A%22jd20200428bilibili%22%2C%22keplerFrom%22%3A%221%22%7D",
+              "cur_price": 87400,
+              "ori_price": 89900,
+              "long_desc": "月销量：90+",
+              "short_title": "米家【发布会同款】小米扫旋牙刷Max【新年礼物】专利*扫旋一体清洁AI智能齿面识别3种功效刷头",
+              "extra_desc": "月销量：90+",
+              "price_desc": "券后",
+              "goods_cur_price": "874",
+              "goods_ori_price": "899",
+              "price_symbol": "¥",
+              "adver": {
+                "adver_id": 706149,
+                "adver_type": 3
+              },
+              "extreme_team_status": false,
+              "support_transition": false,
+              "under_player_interaction_style": 0,
+              "grade_denominator": 0,
+              "star_level": 0,
+              "live_booking_population_threshold": 0,
+              "product_source": "商品来自京东",
+              "product_source_short": "京东",
+              "ori_mark_hidden": 0,
+              "use_multi_cover": false,
+              "labels": [
+                "京东自营"
+              ],
+              "yellow_cart_pannel_pullup": 1,
+              "yellow_cart_pannel_version": 2,
+              "goods_item_id": 124754458,
+              "volume_desc": "月销量：90+",
+              "coupon_desc": "优惠券",
+              "coupon_price": "2500",
+              "product_infos": [
+                {
+                  "title": "消费保障",
+                  "content": "京东物流 · 7天无理由退货"
+                },
+                {
+                  "title": "购物评价",
+                  "content": "好评率9700% · 200+评论"
+                }
+              ],
+              "download_area": 0,
+              "goods_pannel_show": 0,
+              "goods_panel_show": 0,
+              "show_pop_window": 0,
+              "search_show_adbutton": 0,
+              "jump_interaction_style": 0,
+              "live_page_type": 0,
+              "ad_tag_style": {
+                "type": 2,
+                "text": "广告",
+                "text_color": "#999999FF",
+                "bg_border_color": "#999999FF",
+                "bg_color": "#999999FF",
+                "border_color": "#999999FF"
+              },
+              "fold_time": 0,
+              "live_room_popularity": 0,
+              "live_tag_show": false,
+              "dynamic_text": "米家【发布会同款】小米扫旋牙刷Max【新年礼物】专利*扫旋一体清洁AI智能齿面识别3种功效刷头",
+              "grade_level": 0,
+              "ott_jump_url": "https://union-click.jd.com/jdc?p=JF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8\u0026e=163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689",
+              "anim_in_enable": 0,
+              "product_comments": [
+                {
+                  "comment_id": 328082249168,
+                  "title_label": "UP主评论",
+                  "more_label": "查看全部",
+                  "message": "没办法当你的“私人医生”，只好把https://b23.tv/mall-jOzS-8RSKg 送给你，替我早晚照顾你。",
+                  "urls": [
+                    {
+                      "key": "https://b23.tv/mall-jOzS-8RSKg",
+                      "text": "米家【发布会同款】小米扫旋牙刷Max【新年礼物】专利*扫旋一体清洁AI智能齿面识别3种功效刷头",
+                      "callup_url": "openapp.jdmobile://virtual?params=%7B%22category%22%3A%22jump%22%2C%22des%22%3A%22m%22%2C%22url%22%3A%22https%3A%2F%2Funion-click.jd.com%2Fjdc%3Fp%3DJF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8%26e%3D163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689%22%2C%22unionSource%22%3A%22Bzhan%22%2C%22keplerID%22%3A%22jd20200428bilibili%22%2C%22keplerFrom%22%3A%221%22%7D",
+                      "jump_url": "https://union-click.jd.com/jdc?p=JF8BAe8JK1olWAMGV1teDEMSAV8IGloQWQECVlpYDEwnRzBQRQQlBENHFRxWFlVMWzBeTA9KQl1XSwwDVFVPRjtUBAJQAVsMFgQZBD9rZil-eyJCHmBFHT4EfB8XVzhcUjtMKVICAAkJbSUVBm5XRV0VKVBpEj4vCUphCicfW1dhJHZnIC0uVj9ufwl8aChLJXNlLTwEfElhcWZveQFpGXFJLyw_QTdcdw0Bfz9mIQRiJlc-ahFkXBsKZCxuPm1BIic1Wz90Si98ci9NNVlmJz4Vfyt-WgdBeT5DBXFhJwAqYRl-dxx_WC1xKRIAIW4veh51dBlheD51XnIHVA4WaDh_eBpoF1clXQIFXVtfCUMfAl8IGloUVAQLXF9YOHsXBl9KdY-U49CC1ovUk5yslj1JWUfB_7bU7ONtCkoWBm8IE1IdXTYCUlZUCEMeB28LGVIQbQYKUG4u3tG_1uSrw-qtiY6MgP7mOHsnAF84GFoXXQIEUltfDCUSA24JE10VWgMFOlxdCUoXA2kKE10lXQUyV24DZkoQUzsLSQ8VM1pKVxgVSk4VbW8JGVMSVA4BVW5fCUoVAV84Ky9pOEB0NCcKSy1QSg9Rbw8VCVFWHT4EfB8XVzhcfjUXWAddClhdfB18RQ96GlpjVE4yUW5bCk0nAl8\u0026e=163710418_BV1w7SMzBEk1_1798560576076q10a88a85a189q9689",
+                      "highlight_prefix_icon": "https://i0.hdslb.com/bfs/sycp/mgk/img/202202/e678dd37ebe54e6f448bae97c0329c2c.png"
+                    }
+                  ]
+                }
+              ],
+              "product_viewed_text": "15.9w+人已查看商品",
+              "underframe_card_style": 0,
+              "playpage_card_style": 0,
+              "live_auto_play": false,
+              "original_style_level": 0,
+              "live_card_show": false,
+              "enable_tag_move_up": 0,
+              "search_card_style": 0,
+              "outer_id": "100456135456",
+              "item_source": 3,
+              "closed_loop_item": 0,
+              "desc_type": 0,
+              "comment_use_game_page": 0,
+              "story_takeoff_interaction_style": 0,
+              "underframe_icon_type": 0,
+              "live_card_type": 0,
+              "use_engine_author": false,
+              "related_interaction_style": 0,
+              "has_anti_sniping_price": false,
+              "is_simplify_mode": 0
+            },
+            "report_time": 0,
+            "sales_type": 34,
+            "special_industry": false,
+            "preload_landingpage": 0,
+            "share_info": {},
+            "upzone_entrance_type": 0,
+            "upzone_entrance_report_id": 0,
+            "click_area": 0,
+            "shop_id": 1000004123,
+            "up_mid": 10820826,
+            "track_id": "pbaes.rHiTGYHhKQnsYM_3WVEGw3WSbohJy9_z2M30LnsecsNSz5qbu8LNA0e_1w5Koqtdar-c9QV6dRZzWYwPeKU0DlMttRu3xSisZdQllH_6wfWSjU7v4VRxYoULIdyadPxvEKOLhaxAQpGmuurs1cuOzGfepd7l07fi6-3v3uEJWslfI5DV7Y1O3zsTSFrafEB_",
+            "enable_store_direct_launch": 0,
+            "enable_double_jump": false,
+            "from_track_id": "story_0.router-story-2479201-7rvtc.1798560575448.441",
+            "store_callup_card": false,
+            "enable_h5_alert": false,
+            "special_industry_style": 0,
+            "macro_replace_priority": 1,
+            "feedback_panel_style": 0,
+            "ad_content_type": 0,
+            "enable_h5_pre_load": 0,
+            "hot_activity_id": 0,
+            "middle_show_urls": [],
+            "middle_click_urls": [],
+            "product_id": 0,
+            "landingpage_download_style": 2,
+            "download_url_type": 0,
+            "enable_auto_callup": 0,
+            "top_live_stay_time_seconds": 0,
+            "vipshop_fast_framework": 0,
+            "lottery_id": 0,
+            "enable_openapk_dialog": false,
+            "user_cancel_jump_type": 0,
+            "comment_toast_open": 0,
+            "comment_biz_type": 0,
+            "jump_target": 0,
+            "app_exp_params": "{\"story_selection_reinforce_03_style\":0,\"pegasus_live_inline_background_fill\":1,\"story_selection_reinforce_02_style\":2,\"upper_panel_disable_cancel\":1,\"story_live_enterprise_show_delay\":0,\"iaa_iter7_new_alert_style_enabled\":true,\"story_live_goods_card_style\":{\"first_type\":1,\"second_type\":2,\"delay_time\":3000}}"
+          },
+          "creative_style": 1,
+          "up_mid": 10820826
+        },
+        "resource_id": 5324,
+        "source_id": 5325,
+        "client_ip": "222.217.212.243",
+        "is_ad_loc": true
+      }
+    ]
+  }
+}
