@@ -1,14 +1,14 @@
 # NAME: direct-loon.txt
-# UPDATED: 2026-12-31 08:37:41
+# UPDATED: 2026-12-31 18:25:59
 # REPO: https://github.com/y20z/y
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 6528
+# DOMAIN-SUFFIX: 6634
 # DOMAIN-KEYWORD: 42
 # IP-CIDR: 16
 # IP-CIDR6: 6
 # GEOIP: 2
-# ADDED: 2
-# TOTAL: 6612 (geoip:2条 + 自定义:98条 + v2fly:6339条 + acl4ssr:173条)
+# ADDED: 106
+# TOTAL: 6718 (geoip:2条 + 自定义:98条 + v2fly:6445条 + acl4ssr:173条)
 
 api.blipsandchitz.me
 cn.download.nvidia.com
@@ -90,6 +90,7 @@ xtratime.qcomgeo2.com
 .5ddd.com
 .5fun.com
 .5gzm.net
+.5i5j.com
 .5you.com
 .7k7k.com
 .7sef.com
@@ -248,6 +249,7 @@ xtratime.qcomgeo2.com
 .315che.com
 .360-jr.com
 .360buy.com
+.360che.com
 .360doc.com
 .360jie.com
 .360kan.com
@@ -285,6 +287,7 @@ xtratime.qcomgeo2.com
 .17usoft.net
 .17zuoye.com
 .17zuoye.net
+.21wecan.com
 .36krcdn.com
 .36krcnd.com
 .36linkr.com
@@ -358,6 +361,7 @@ xtratime.qcomgeo2.com
 .115cloud.net
 .163jiasu.com
 .178linux.com
+.263xmail.com
 .360-game.net
 .360dlcdn.com
 .360qhcdn.com
@@ -478,6 +482,7 @@ xtratime.qcomgeo2.com
 .afdian.net
 .afeica.com
 .afzhan.com
+.aibank.com
 .aihst8.com
 .aipage.com
 .airnut.com
@@ -514,6 +519,7 @@ xtratime.qcomgeo2.com
 .apifox.com
 .apimkt.net
 .appinn.com
+.apusic.com
 .asczwa.com
 .asklib.com
 .asktug.com
@@ -533,6 +539,8 @@ xtratime.qcomgeo2.com
 .acctdns.com
 .acctdns.net
 .acgdraw.com
+.aidaxue.com
+.aifuwus.com
 .aiqicha.com
 .aiskycn.com
 .aixifan.com
@@ -847,6 +855,7 @@ xtratime.qcomgeo2.com
 .bdmozon.com
 .bdtjrcv.com
 .benfuip.com
+.bestcem.com
 .bestrhy.com
 .bfcdnbf.com
 .bfcdnrd.com
@@ -995,6 +1004,7 @@ xtratime.qcomgeo2.com
 .biancheng.net
 .bidchance.com
 .bigdatacq.com
+.bigdataxy.com
 .bilicomic.com
 .bilivideo.com
 .bilivideo.net
@@ -1012,6 +1022,7 @@ xtratime.qcomgeo2.com
 .btgtravel.com
 .bthhotels.com
 .buyjingxi.com
+.bydglobal.com
 .byte-edge.com
 .byte-gslb.com
 .byte-test.com
@@ -1095,6 +1106,7 @@ xtratime.qcomgeo2.com
 .bdsagslbtest.com
 .bestdataclub.com
 .bilibiligame.net
+.bydoceanauto.com
 .byteactivity.com
 .byted-static.com
 .bytedanceapi.com
@@ -1205,6 +1217,7 @@ xtratime.qcomgeo2.com
 .clewm.net
 .cmpay.com
 .cn163.net
+.cnfin.com
 .cnfol.com
 .cnlaw.net
 .cnppa.org
@@ -1269,6 +1282,7 @@ xtratime.qcomgeo2.com
 .cmread.com
 .cnbksy.com
 .cnepub.com
+.cnledw.com
 .cnmooc.org
 .cnmstl.net
 .cnpsec.com
@@ -1305,14 +1319,18 @@ xtratime.qcomgeo2.com
 .cxbiji.com
 .cyagen.com
 .chushou.tv
+.catarc.tech
 .chunyu.mobi
 .chushi.cool
 .c-ctrip.com
 .cainiao.com
 .camcard.com
 .caoliao.net
+.cargeer.com
 .casarte.com
 .cbinews.com
+.cbndata.com
+.cbnweek.com
 .ccbfund.com
 .ccidcom.com
 .cctvpic.com
@@ -1463,6 +1481,7 @@ xtratime.qcomgeo2.com
 .cdndoctor.com
 .cerambath.org
 .chainnode.com
+.changhong.com
 .chaoxingv.com
 .chashebao.com
 .chatdrama.net
@@ -1505,6 +1524,7 @@ xtratime.qcomgeo2.com
 .cztvcloud.com
 .cabbagebox.com
 .cache4ever.com
+.caiwennews.com
 .camscanner.com
 .cardbaobao.com
 .ccbfutures.com
@@ -1741,6 +1761,7 @@ xtratime.qcomgeo2.com
 .dxy.com
 .dewu.co
 .dpma.cc
+.d1ev.com
 .dayu.com
 .dewu.com
 .dewu.net
@@ -1748,6 +1769,8 @@ xtratime.qcomgeo2.com
 .dj99.com
 .dmzj.com
 .dopa.com
+.droi.com
+.dtcj.com
 .duba.com
 .duba.net
 .dxzq.net
@@ -1787,6 +1810,7 @@ xtratime.qcomgeo2.com
 .docer.com
 .docin.com
 .douyu.com
+.dramx.com
 .druid.vip
 .duapp.com
 .duapp.net
@@ -1940,6 +1964,7 @@ xtratime.qcomgeo2.com
 .doubanio.com
 .douyinec.com
 .douyinfe.com
+.droitong.com
 .dtstatic.com
 .duolabao.com
 .dutenews.com
@@ -2101,6 +2126,7 @@ xtratime.qcomgeo2.com
 .emarbox.com
 .emoriko.com
 .extfans.com
+.ezijing.com
 .edgeone.cool
 .easesale.com
 .easyliao.com
@@ -2367,6 +2393,7 @@ xtratime.qcomgeo2.com
 .forevernine.com
 .foundertype.com
 .fzfinancing.com
+.fangchengbao.com
 .fanqiesdkpic.com
 .fanqiesdkvod.com
 .feishuoffice.com
@@ -2396,6 +2423,7 @@ xtratime.qcomgeo2.com
 .gxb.io
 .gio.ren
 .gtm.pub
+.gwy.com
 .gitv.tv
 .gdrc.com
 .gei6.com
@@ -2429,6 +2457,7 @@ xtratime.qcomgeo2.com
 .glxcc.net
 .gmz88.com
 .gneec.com
+.go2yd.com
 .godic.net
 .golue.com
 .goodq.top
@@ -2436,6 +2465,7 @@ xtratime.qcomgeo2.com
 .gpall.net
 .gracg.com
 .gseen.com
+.gsxtj.com
 .gtags.net
 .gtimg.com
 .guabu.com
@@ -2475,6 +2505,7 @@ xtratime.qcomgeo2.com
 .gootho.com
 .got001.com
 .gsadds.com
+.gsxcdn.com
 .gtarsc.com
 .gtgres.com
 .guaiku.com
@@ -2511,6 +2542,7 @@ xtratime.qcomgeo2.com
 .gameitop.com
 .gameloop.com
 .gamersky.com
+.gaotu100.com
 .gcloudcs.com
 .geekbang.org
 .geekpark.net
@@ -2544,6 +2576,7 @@ xtratime.qcomgeo2.com
 .growingio.com
 .gsensebot.com
 .guanyierp.com
+.guanyiyun.com
 .guoxinmac.com
 .goto-game.mobi
 .gaapqcloud.com
@@ -2622,6 +2655,7 @@ xtratime.qcomgeo2.com
 .honor.com
 .hqdoc.com
 .hqpcb.com
+.hrloo.com
 .htjsq.com
 .htsec.com
 .hualv.com
@@ -2671,6 +2705,7 @@ xtratime.qcomgeo2.com
 .hrsecn.com
 .hrtsea.com
 .hsfund.com
+.hstong.com
 .huaban.com
 .huanle.com
 .huawei.com
@@ -2749,6 +2784,7 @@ xtratime.qcomgeo2.com
 .hwcdnsre.com
 .hwclouds.com
 .hwocloud.com
+.hyhudong.com
 .hwclouds.mobi
 .haiercash.com
 .handanjob.com
@@ -2975,6 +3011,7 @@ xtratime.qcomgeo2.com
 .idcquan.com
 .idqqimg.com
 .iflyink.com
+.iflypix.com
 .iflyrec.com
 .iflysec.com
 .iflytek.com
@@ -2999,9 +3036,12 @@ xtratime.qcomgeo2.com
 .ibuychem.com
 .icntvcdn.com
 .icplishi.com
+.idiaoyan.com
 .ifeilian.com
 .ifengimg.com
 .ifengmap.com
+.iflydocs.com
+.iflynote.com
 .igpsport.com
 .ijiandao.com
 .ijinshan.com
@@ -3025,6 +3065,7 @@ xtratime.qcomgeo2.com
 .ibangbank.com
 .ibytedapm.com
 .ichangtou.com
+.ichemsafe.com
 .idongdong.com
 .idonguapi.com
 .iesdouyin.com
@@ -3046,6 +3087,7 @@ xtratime.qcomgeo2.com
 .idouyinpic.com
 .idouyinvod.com
 .ieshuodong.net
+.iflyhealth.com
 .ileapcloud.com
 .imcapptest.com
 .isealsuite.com
@@ -3061,6 +3103,7 @@ xtratime.qcomgeo2.com
 .ibdxigualive.com
 .ica-alliance.org
 .icbcstandard.com
+.iflyresearch.com
 .ihaohaoxuexi.com
 .ihappystudio.com
 .ihuoshanlive.com
@@ -3088,6 +3131,7 @@ xtratime.qcomgeo2.com
 .jdh.com
 .jdl.com
 .jdx.com
+.jdy.com
 .jia.com
 .jlc.com
 .jsj.top
@@ -3382,6 +3426,8 @@ xtratime.qcomgeo2.com
 .ku25.com
 .kaola.com
 .kd100.com
+.kdfpy.com
+.kdzwy.com
 .kejet.net
 .keniu.com
 .keyoo.com
@@ -3389,6 +3435,7 @@ xtratime.qcomgeo2.com
 .kimxz.com
 .kjcdn.com
 .kksmg.com
+.konka.com
 .koowo.com
 .koyso.com
 .ksord.com
@@ -3508,6 +3555,7 @@ xtratime.qcomgeo2.com
 .kantianqi.net
 .kaoshibao.com
 .ketangpai.com
+.kingdeect.com
 .kiwa-tech.com
 .knewsmart.com
 .ksyungslb.com
@@ -3523,6 +3571,7 @@ xtratime.qcomgeo2.com
 .kankannews.com
 .kechuangai.com
 .kidsccshow.com
+.kingdeepay.com
 .koudaitong.com
 .kuaicha888.com
 .kuaishouzt.com
@@ -3534,6 +3583,7 @@ xtratime.qcomgeo2.com
 .kaijiacloud.com
 .kanshangjie.com
 .keboyunxiao.com
+.kefutoutiao.com
 .kuaishoupay.com
 .kugousenior.com
 .kuaiduizuoye.com
@@ -3562,6 +3612,7 @@ xtratime.qcomgeo2.com
 .lezi.com
 .lhzq.com
 .liba.com
+.lmtw.com
 .lppz.com
 .luoo.net
 .laomo.me
@@ -3578,6 +3629,7 @@ xtratime.qcomgeo2.com
 .lecoo.com
 .lf126.net
 .lf127.net
+.lfppt.com
 .linsn.com
 .liunn.com
 .ljcdn.com
@@ -3618,6 +3670,7 @@ xtratime.qcomgeo2.com
 .liqucn.com
 .llsapp.com
 .llscdn.com
+.lockin.com
 .lofter.com
 .longre.com
 .loupan.com
@@ -3703,6 +3756,7 @@ xtratime.qcomgeo2.com
 .lenovomm.com
 .leturich.org
 .letvlive.com
+.leyoujia.com
 .leyuansu.com
 .lgstatic.com
 .lianlian.com
@@ -3850,6 +3904,7 @@ xtratime.qcomgeo2.com
 .mieco.net
 .mifon.com
 .mipay.com
+.mipay.net
 .moark.com
 .moedu.com
 .mogoo.com
@@ -3873,6 +3928,7 @@ xtratime.qcomgeo2.com
 .mamayz.com
 .mamecn.com
 .manben.com
+.manjuu.com
 .maoyan.com
 .maoyun.com
 .mapbar.com
@@ -3890,6 +3946,7 @@ xtratime.qcomgeo2.com
 .meiqia.com
 .meiyan.com
 .meizgd.com
+.mengya.com
 .merach.com
 .mi-dun.com
 .mi-fds.com
@@ -3946,6 +4003,7 @@ xtratime.qcomgeo2.com
 .mechina.org
 .meifang.com
 .meijian.com
+.meiling.com
 .meituan.com
 .meituan.net
 .meloong.com
@@ -3988,6 +4046,7 @@ xtratime.qcomgeo2.com
 .mcpworld.com
 .mddclass.com
 .mechrevo.com
+.meethome.com
 .meika360.com
 .meishitx.com
 .miaoshou.net
@@ -3995,6 +4054,7 @@ xtratime.qcomgeo2.com
 .midasbuy.com
 .mihoyocg.com
 .mihuashi.com
+.mingluji.com
 .minimaxi.com
 .minitiao.com
 .missevan.com
@@ -4039,6 +4099,7 @@ xtratime.qcomgeo2.com
 .migucloud.com
 .miguvideo.com
 .miot-spec.org
+.mixiaojin.com
 .mojichina.com
 .moyubuluo.com
 .mumbuy365.com
@@ -4116,6 +4177,7 @@ xtratime.qcomgeo2.com
 .nn.com
 .nic.xin
 .nio.com
+.nucc.com
 .nxog.top
 .ngacn.cc
 .nlyd.club
@@ -4123,6 +4185,7 @@ xtratime.qcomgeo2.com
 .nease.net
 .netzz.net
 .newyx.net
+.nfzmy.com
 .nlark.com
 .npsv6.com
 .nruan.com
@@ -4139,11 +4202,13 @@ xtratime.qcomgeo2.com
 .nbmzyy.com
 .nellit.net
 .nellit.xyz
+.net263.com
 .netbig.top
 .newasp.net
 .newniu.com
 .newssc.org
 .nffund.com
+.nfnews.com
 .ngabbs.com
 .nocode.com
 .netease.im
@@ -4223,6 +4288,7 @@ xtratime.qcomgeo2.com
 .ottcn.com
 .owsgo.com
 .oppoer.me
+.occpay.com
 .ofweek.com
 .oicq88.com
 .okjike.com
@@ -4261,6 +4327,7 @@ xtratime.qcomgeo2.com
 .ourschool.cc
 .octavedge.com
 .oldboyedu.com
+.openeuler.org
 .openkylin.top
 .openmidas.com
 .oppocolor.com
@@ -4442,6 +4509,7 @@ xtratime.qcomgeo2.com
 .qiniu.com
 .qixin.com
 .qm989.com
+.qmail.com
 .qmniu.com
 .qnsdk.com
 .qnssl.com
@@ -4490,6 +4558,7 @@ xtratime.qcomgeo2.com
 .qhimgs4.com
 .qhimgs5.com
 .qhimgs6.com
+.qiandai.com
 .qianjia.com
 .qianuni.com
 .qianwen.com
@@ -4533,6 +4602,7 @@ xtratime.qcomgeo2.com
 .qiniucdn.com
 .qiniudns.com
 .qiumibao.com
+.qizhidao.com
 .qlivecdn.com
 .qunarcdn.com
 .quyixian.com
@@ -4603,9 +4673,11 @@ xtratime.qcomgeo2.com
 .rdnsdb.com
 .realme.com
 .realme.net
+.redocn.com
 .renren.com
 .repaik.com
 .resset.com
+.rtxapp.com
 .ruiwen.com
 .runoob.com
 .ruseer.com
@@ -4772,6 +4844,7 @@ xtratime.qcomgeo2.com
 .sys321.com
 .sz-jlc.com
 .szbdyd.com
+.szhome.com
 .szlcsc.com
 .sznews.com
 .shengyi.ai
@@ -4807,6 +4880,7 @@ xtratime.qcomgeo2.com
 .southcn.com
 .speedws.org
 .speiyou.com
+.spsspro.com
 .sseinfo.com
 .ssports.com
 .stdaily.com
@@ -4869,6 +4943,7 @@ xtratime.qcomgeo2.com
 .syxlgame.com
 .szlhtram.com
 .seclab.online
+.sae-china.org
 .sanguosha.com
 .sanweihou.com
 .saraba1st.com
@@ -4903,6 +4978,7 @@ xtratime.qcomgeo2.com
 .sslibrary.com
 .static163.net
 .stockstar.com
+.szhomeimg.com
 .shangzhibo.tv
 .shinescan.tech
 .sf-express.com
@@ -4924,6 +5000,7 @@ xtratime.qcomgeo2.com
 .staticfile.org
 .steamchina.com
 .suningbank.com
+.suzhoubank.com
 .seasungames.com
 .senseavatar.com
 .sf-airlines.com
@@ -5172,6 +5249,7 @@ xtratime.qcomgeo2.com
 .tnettms.com
 .tongdun.net
 .toplife.com
+.touchev.com
 .toutiao.com
 .touying.com
 .tr-test.net
@@ -5182,6 +5260,7 @@ xtratime.qcomgeo2.com
 .tuchong.com
 .tuer123.com
 .tuicool.com
+.tukuppt.com
 .tutuapp.com
 .txyscdn.com
 .txyscdn.net
@@ -5212,6 +5291,7 @@ xtratime.qcomgeo2.com
 .touqikan.com
 .toursbms.com
 .trustutn.org
+.tujiacdn.com
 .tuniucdn.com
 .tuwanjun.com
 .tshell.online
@@ -5311,6 +5391,7 @@ xtratime.qcomgeo2.com
 .tencenteiam.com
 .tencentmaas.com
 .tencentmind.com
+.tengshiauto.com
 .thefastfile.com
 .themisweeps.com
 .thinkerride.com
@@ -5332,6 +5413,7 @@ xtratime.qcomgeo2.com
 .tencentmusic.com
 .tencentproxy.com
 .tencentstart.com
+.tencentsuite.com
 .tendbcluster.com
 .tenpayglobal.com
 .thelarkcloud.com
@@ -5364,6 +5446,7 @@ xtratime.qcomgeo2.com
 .tencentcloudcr.com
 .tencentcloudns.com
 .tencentdevices.com
+.tencentmeeting.com
 .texasholdemcup.com
 .texasholdemcup.net
 .tianxiajiameng.com
@@ -5434,6 +5517,7 @@ xtratime.qcomgeo2.com
 .ulife.group
 .ucgslb.info
 .ubssdic.com
+.udeskcs.com
 .ufileos.com
 .ugediao.com
 .umetrip.com
@@ -5728,6 +5812,7 @@ xtratime.qcomgeo2.com
 .wtzw.com
 .wxdw.top
 .wxzq.com
+.wykw.com
 .weico.cc
 .winos.me
 .wss.email
@@ -5794,6 +5879,7 @@ xtratime.qcomgeo2.com
 .weidian.com
 .weixing.com
 .wenjuan.com
+.wenjuan.pub
 .wenkeju.com
 .winwin7.com
 .winxuan.com
@@ -5867,7 +5953,9 @@ xtratime.qcomgeo2.com
 .whlovehome.com
 .windows7en.com
 .winxuancdn.com
+.wojiacloud.com
 .wxcloudrun.com
+.wxworklive.com
 .wenxiaozhan.com
 .wenxiaozhan.net
 .windows10zj.com
@@ -5942,7 +6030,10 @@ xtratime.qcomgeo2.com
 .xdtool.com
 .xeknow.com
 .xesimg.com
+.xf-yun.com
+.xfb365.com
 .xfdown.com
+.xfinfr.com
 .xhlsgs.com
 .xhscdn.com
 .xhscdn.net
@@ -5950,6 +6041,7 @@ xtratime.qcomgeo2.com
 .xiamai.net
 .xiaomi.com
 .xiaomi.net
+.xinfei.com
 .xiucai.com
 .xmcimg.com
 .xmgdjt.net
@@ -5958,6 +6050,7 @@ xtratime.qcomgeo2.com
 .xsa239.com
 .xueche.com
 .xueqiu.com
+.xueshu.com
 .xunlei.com
 .xunyou.com
 .xwbank.com
@@ -5979,6 +6072,7 @@ xtratime.qcomgeo2.com
 .xunyou.mobi
 .xa-bank.com
 .xboxfan.com
+.xcarimg.com
 .xdqtech.com
 .xf-fund.com
 .xhaiwai.com
@@ -6066,6 +6160,7 @@ xtratime.qcomgeo2.com
 .xuexitong.com
 .xunfeixxj.com
 .xunjiepdf.com
+.xfyousheng.com
 .xiachufang.com
 .xiaoe-tech.com
 .xiaojukeji.com
@@ -6111,6 +6206,7 @@ xtratime.qcomgeo2.com
 .xiangrikuisite.com
 .xiaoxiongxitong.com
 .xiaoyuankousuan.com
+.xunfeihealthcare.com
 .xn--ces58mzziik1c.com
 .xiangrikuijianzhan.com
 .yun
@@ -6242,6 +6338,7 @@ xtratime.qcomgeo2.com
 .yiyaojd.com
 .yizhibo.com
 .ynsj001.com
+.yohipay.com
 .youcash.com
 .youjiao.com
 .youxigt.com
@@ -6260,11 +6357,13 @@ xtratime.qcomgeo2.com
 .yzcsoft.com
 .ydstatic.com
 .yebinnet.com
+.yeelight.com
 .yeyoucdn.com
 .yigoonet.com
 .yinxiang.com
 .yiqiaigc.com
 .yizhitou.com
+.yonsuite.com
 .youshang.com
 .youxiake.com
 .youxibao.com
@@ -6305,6 +6404,7 @@ xtratime.qcomgeo2.com
 .ytoluohan.xin
 .yuanfudao.com
 .yuansouti.com
+.yundeeiot.com
 .yunfancdn.com
 .yunjitele.com
 .yunkanpan.com
@@ -6325,14 +6425,18 @@ xtratime.qcomgeo2.com
 .ytoholding.com
 .yuanqidesk.com
 .yushanfang.com
+.yangcong345.com
+.yemacaijing.com
 .yibanbianji.com
 .yichengwlkj.com
+.yidianzixun.com
 .yikaochacha.com
 .yillionbank.com
 .yingyonghui.com
 .yinzhaowang.com
 .yonyoucloud.com
 .youxituoluo.com
+.yangwangauto.com
 .yidianliulan.com
 .yihaodianimg.com
 .yingjiesheng.com
@@ -6343,6 +6447,7 @@ xtratime.qcomgeo2.com
 .youzhiyouxing.com
 .yundouxueyuan.com
 .yuantongyizhan.com
+.yangcongxueyuan.com
 .yhgfb-cn-static.com
 .yuweikuijianzhan.com
 .yuanzhiyijiantong.com
@@ -6505,6 +6610,7 @@ xtratime.qcomgeo2.com
 .zuowenku.net
 .zxhgroup.com
 .zuoyebang.cc
+.zaimanhua.com
 .zdnscloud.biz
 .zdnscloud.com
 .zdnscloud.net
