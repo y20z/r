@@ -1,15 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-30 15:04:43
+# UPDATED: 2026-12-31 18:25:59
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37429
+# DOMAIN-SUFFIX: 37470
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 14
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 66
-# REMOVED: 24
-# TOTAL: 37524 (自定义:124条 + greatfire:36015条 + gfwlist:1371条 + telegram:14条)
+# ADDED: 53
+# REMOVED: 12
+# TOTAL: 37565 (自定义:124条 + greatfire:36055条 + gfwlist:1372条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -583,6 +583,7 @@
 .12vpx.com
 .15yan.com
 .16aaa.net
+.17rip.com
 .17xsj.com
 .18acg.vip
 .18avx.com
@@ -1525,6 +1526,7 @@
 .30boxes.com
 .32thing.com
 .33btjia.com
+.51fans1.com
 .51jiasu.com
 .51kc003.com
 .52shuku.vip
@@ -1672,6 +1674,7 @@
 .1120022.net
 .1124422.net
 .1124433.net
+.1126633.net
 .1126644.net
 .1128513.com
 .1128822.net
@@ -2084,6 +2087,7 @@
 .1775000999.com
 .72724243473.de
 .3boys2girls.com
+.3bscientific.cn
 .4bluestones.biz
 .4kpornvideos.tv
 .5cuerdas.com.ar
@@ -2701,6 +2705,7 @@
 .acevpn.com
 .acgbox.org
 .acgcbk.vip
+.acgfav.com
 .acgfun.xyz
 .acgmhs.com
 .acgxmh.com
@@ -3192,6 +3197,7 @@
 .axl-soft.jp
 .azonline.de
 .a-wha.idv.tw
+.aaaav.com.tw
 .abril.com.br
 .acorn.gov.au
 .acsip.com.tw
@@ -5202,6 +5208,7 @@
 .blowjob.com
 .blubrry.com
 .bluecad.com
+.bluesky.com
 .bm16888.com
 .bm20000.com
 .bnrbook.com
@@ -6229,6 +6236,7 @@
 .bridgethewise.net
 .brightcovecdn.com
 .brilliant-vip.com
+.bringthefresh.com
 .broadpressinc.com
 .broadwayplaza.com
 .buddhistmedia.com
@@ -6842,6 +6850,7 @@
 .croxy.org
 .croxy.red
 .crrev.com
+.crvpn.com
 .cs013.com
 .cs017.com
 .cs047.com
@@ -7386,6 +7395,7 @@
 .changeip.co
 .charuhas.in
 .chatfree.cc
+.chatgate.ai
 .chatgptx.de
 .chatkira.ai
 .chenpipi.cn
@@ -7444,6 +7454,7 @@
 .cos-m9s.club
 .cute766.info
 .cabet161.com
+.cabet181.com
 .cabet225.com
 .cabet251.com
 .cabet269.com
@@ -7575,6 +7586,7 @@
 .coolaler.com
 .coolinet.com
 .coolinet.net
+.corbacho.net
 .coreavpn.net
 .coreboot.org
 .coreclan.net
@@ -7624,7 +7636,6 @@
 .cnbtkitty.cc
 .cnbtkitty.pw
 .cnbtkitty.ws
-.codeburst.io
 .codeshare.io
 .coffeecat.ai
 .colorloop.ai
@@ -7654,6 +7665,7 @@
 .crikey.com.au
 .ctcwri.idv.tw
 .cwbook.com.tw
+.cableav.video
 .catgirl.cloud
 .chongji.or.kr
 .coastfm.co.uk
@@ -7787,6 +7799,7 @@
 .cosmicwin.com
 .cotizalia.com
 .crabdance.com
+.craftkeys.com
 .craftwork.com
 .crazypool.org
 .crazyporn.xxx
@@ -8601,7 +8614,6 @@
 .closeguantanamo.org
 .cloudflare-ipfs.com
 .cmcbiblereading.com
-.col3negoriginal.org
 .communistcrimes.org
 .conflictnations.com
 .consumerreports.com
@@ -9036,6 +9048,7 @@
 .dec26.com
 .dec27.com
 .dec28.com
+.dec31.com
 .deeps.net
 .deggo.fyi
 .delem.com
@@ -9084,7 +9097,6 @@
 .dporn.com
 .drgan.net
 .dryav.com
-.dsn00.com
 .dtdns.net
 .dtnpf.com
 .dubai.com
@@ -9248,6 +9260,7 @@
 .dslady.com
 .dsn101.com
 .dsn153.com
+.dsn155.com
 .dsn203.com
 .dsn205.com
 .dsn207.com
@@ -9708,6 +9721,7 @@
 .digifinex.com
 .digifinex.vip
 .digisfera.com
+.digitizen.com
 .dirtybros.com
 .dirtyflix.com
 .dirtyship.com
@@ -11233,6 +11247,7 @@
 .englishforeveryone.org
 .epochtimes-romania.com
 .equallyobviouslint.com
+.evergreenchevrolet.com
 .emisorascolombianas.co
 .earthhealingproject.com
 .effectivecpmcontent.com
@@ -12232,6 +12247,7 @@
 .filternet.nl
 .fiordclub.ro
 .firetweet.io
+.fireworks.ai
 .flamebird.cn
 .flareflow.tv
 .flashnews.gr
@@ -13267,6 +13283,7 @@
 .genyt.xyz
 .getav.net
 .gettr.com
+.getty.edu
 .getvy.net
 .gevpn.com
 .gfdfg.com
@@ -13840,6 +13857,7 @@
 .gamitisa.com
 .gaochunv.com
 .gartlive.com
+.gateable.com
 .gatecoin.com
 .gatewang.com
 .gatustox.net
@@ -14291,7 +14309,6 @@
 .govastileto.gr
 .greengelato.ro
 .greenhealth.hk
-.gtavicecity.ru
 .get.dappcdn.com
 .galaxies.com.tw
 .gamebase.com.tw
@@ -14356,6 +14373,7 @@
 .goatsedance.com
 .godswarroom.com
 .gofun-china.com
+.gogogoldwin.com
 .golden-ages.org
 .goldengoose.com
 .golosislama.com
@@ -14934,6 +14952,7 @@
 .hjf0d.com
 .hjg58.com
 .hjvpn.com
+.hjw01.com
 .hk256.dev
 .hkchr.org
 .hkcoc.com
@@ -15979,6 +15998,7 @@
 .historydaily.org
 .historylines.net
 .historytoday.com
+.hitorikoubou.com
 .hizb-turkiye.com
 .hizbuttahrir.org
 .hkchronicles.com
@@ -17594,6 +17614,7 @@
 .jieav.com
 .jigsy.com
 .jimdo.com
+.jinri.one
 .jinse.com
 .jitsi.com
 .jj656.net
@@ -17797,6 +17818,7 @@
 .jmail.world
 .jrnen.co.th
 .judes.co.uk
+.javass.love
 .javbus.cyou
 .javbus.hair
 .javbus.work
@@ -18535,6 +18557,7 @@
 .kaine.pro
 .kakao.com
 .kaku5.com
+.kan84.net
 .kanfb.com
 .kards.com
 .kazeo.com
@@ -18664,6 +18687,7 @@
 .keecha.com
 .keenow.com
 .keepoa.com
+.keichi.dev
 .kelerd.com
 .kelkoo.com
 .kenxxx.com
@@ -18829,11 +18853,13 @@
 .kohsoku.info
 .kycloud.asia
 .kabeneko.net
+.kagimail.com
 .kakaocdn.net
 .kamigami.org
 .kamuktas.com
 .kankanwu.com
 .kanliao1.one
+.kanliao7.org
 .kanporno.com
 .kantotin.com
 .kanxi123.com
@@ -18912,6 +18938,7 @@
 .kakaotalk.com
 .kandouren.com
 .kangfuzhe.org
+.kanliao13.org
 .kaspersky.com
 .kassataya.com
 .katestube.com
@@ -18956,7 +18983,6 @@
 .kemenkeu.go.id
 .kimyoung.co.kr
 .kmathers.co.uk
-.kosdaqca.or.kr
 .koshin-s.co.jp
 .kristaps.id.lv
 .kyoto-np.co.jp
@@ -19208,7 +19234,6 @@
 .lund.se
 .lyit.ie
 .lfy.life
-.lit.link
 .laod.org
 .lcms.org
 .lcpd.com
@@ -19368,6 +19393,7 @@
 .ld2222.tv
 .leaver.me
 .left21.hk
+.legame.tw
 .legmas.ro
 .lelele.cc
 .lemouv.fr
@@ -19748,6 +19774,7 @@
 .liaobots.com
 .liberdon.com
 .librevpn.org
+.liderler.com
 .liebelib.net
 .lifanacg.com
 .lifelock.com
@@ -20860,6 +20887,7 @@
 .manhub.com
 .mankey.com
 .manmin.org
+.manosx.com
 .manybo.com
 .manymo.com
 .manyue.org
@@ -21701,6 +21729,7 @@
 .missav789.com
 .missav888.com
 .misstibet.com
+.mitao2026.com
 .mitaoporn.com
 .mixhdporn.com
 .mjfuentes.com
@@ -23830,6 +23859,7 @@
 .onhdd.de
 .onion.im
 .onion.ly
+.onion.to
 .onion.ws
 .ourtv.hk
 .oc.com.ar
@@ -23873,7 +23903,6 @@
 .ooo36.net
 .oovpn.com
 .openx.com
-.openx.net
 .opera.com
 .opjav.com
 .opnir.com
@@ -24175,7 +24204,6 @@
 .ordermade.net
 .orfonline.org
 .organiser.org
-.ossplanet.net
 .ourartnet.com
 .outlawtgp.com
 .over-blog.com
@@ -24934,6 +24962,7 @@
 .pornhub.it
 .pornjoy.ai
 .pornkai.de
+.porntok.io
 .postimg.cc
 .preming.si
 .prismic.io
@@ -25314,6 +25343,7 @@
 .porn2021.biz
 .porn4you.xxx
 .pornalin.com
+.porncide.com
 .porndead.com
 .porndish.com
 .pornditt.com
@@ -26999,6 +27029,7 @@
 .reuters.it
 .reuters.pl
 .reuters.tv
+.ribolov.lv
 .riddikx.de
 .ritouki.jp
 .rosalie.cz
@@ -28737,7 +28768,6 @@
 .sabcnews.com
 .safechat.com
 .safervpn.com
-.sagernet.org
 .saiboyun.org
 .saifeng3.com
 .saltbush.com
@@ -29317,6 +29347,7 @@
 .solarmovie.eu
 .solarpanel.si
 .solidwhite.de
+.sourcesage.co
 .speedcloud.cc
 .sperantatv.ro
 .spidersweb.pl
@@ -30219,6 +30250,7 @@
 .santoriniorologas.gr
 .schwaebische-post.de
 .stablediffusionai.ai
+.sing-box.sagernet.org
 .singaporepools.com.sg
 .singletonargus.com.au
 .safestcontentgate.com
@@ -30276,7 +30308,6 @@
 .sufficientvelocity.com
 .sundayguardianlive.com
 .socialmediaakademie.de
-.sueddeutschezeitung.de
 .shortconn.im.qcloud.com
 .serviciodeempleo.gov.co
 .seymourtelegraph.com.au
@@ -31108,6 +31139,7 @@
 .tlc8829.com
 .tlc9662.com
 .tnaflix.com
+.toenail.net
 .tofunft.com
 .tokyocn.com
 .tomocha.net
@@ -31308,6 +31340,7 @@
 .technadu.com
 .teddysun.com
 .teenpies.com
+.teenporn.com
 .teenport.com
 .teensnow.com
 .teentugs.com
@@ -31379,6 +31412,7 @@
 .to-v2tun.xyz
 .toadlink.icu
 .todaydns.com
+.toenails.net
 .toesbait.xyz
 .togetter.com
 .tokencan.com
@@ -31508,6 +31542,7 @@
 .torrentz2.is
 .triagrama.cl
 .trustpool.ru
+.ttppqzrxl.cc
 .tuoitrevn.es
 .turntable.fm
 .tutifruta.pt
@@ -32883,6 +32918,7 @@
 .uvsr.org
 .uzon.org
 .ujaen.es
+.umami.is
 .unext.jp
 .unibe.ch
 .unisa.it
@@ -32971,6 +33007,7 @@
 .usi.gov.au
 .uswap.tube
 .u-file.net
+.u5book.com
 .u89168.com
 .ua-cam.com
 .ua1lib.org
@@ -33287,7 +33324,6 @@
 .uhdsexmovies.com
 .uiassistance.com
 .ultrafappers.com
-.ultramegabit.com
 .ultrasurfing.com
 .unblockchina.org
 .unblockmyweb.com
@@ -33353,6 +33389,7 @@
 .uyghur-archive.com
 .uyghuramerican.org
 .uyghurcongress.org
+.uyghurlanguage.com
 .uyghurtetqiqat.org
 .uyghurtribunal.com
 .uniteqhydraulik.de
@@ -33445,6 +33482,7 @@
 .vpn.run
 .vzw.com
 .v2ex.co
+.vast.ai
 .vc33.tk
 .veed.io
 .vern.cc
@@ -34479,6 +34517,7 @@
 .wbs.ac.uk
 .wtv.co.nz
 .www.guide
+.wall.cash
 .wepn.info
 .wjbk.site
 .wn03.shop
@@ -34496,7 +34535,6 @@
 .w88c1.com
 .w88cn.com
 .wa988.org
-.wahas.com
 .wango.org
 .wanmm.com
 .wasel.pro
@@ -35330,6 +35368,7 @@
 .worldheritage.org
 .worldnetdaily.com
 .worldpornguru.com
+.worldradiomap.com
 .worldsmileday.com
 .worldwideworx.com
 .wrinklefreeit.com
@@ -35850,6 +35889,7 @@
 .xfollow.com
 .xfreehd.com
 .xh88879.com
+.xhg2023.com
 .xhwide1.com
 .xhwide2.com
 .xhwide3.com
@@ -37049,6 +37089,7 @@
 .zrii.com
 .zszy.top
 .ztlt.org
+.ztod.com
 .zwdu.com
 .zxzj.vip
 .zyns.com
