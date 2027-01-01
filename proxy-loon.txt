@@ -1,5 +1,5 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2027-01-01 18:10:04
+# UPDATED: 2027-01-01 19:36:48
 # REPO: https://github.com/y20z/y
 # DOMAIN-SUFFIX: 37505
 # DOMAIN-KEYWORD: 66
@@ -7,8 +7,6 @@
 # IP-CIDR: 14
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 58
-# REMOVED: 23
 # TOTAL: 37600 (自定义:124条 + greatfire:36091条 + gfwlist:1371条 + telegram:14条)
 
 .4.gp
