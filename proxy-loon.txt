@@ -1,15 +1,15 @@
 # NAME: proxy-loon.txt
-# UPDATED: 2026-12-31 18:25:59
+# UPDATED: 2027-01-01 18:10:04
 # REPO: https://github.com/y20z/y
-# DOMAIN-SUFFIX: 37470
+# DOMAIN-SUFFIX: 37505
 # DOMAIN-KEYWORD: 66
 # DOMAIN-WILDCARD: 4
 # IP-CIDR: 14
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 53
-# REMOVED: 12
-# TOTAL: 37565 (自定义:124条 + greatfire:36055条 + gfwlist:1372条 + telegram:14条)
+# ADDED: 58
+# REMOVED: 23
+# TOTAL: 37600 (自定义:124条 + greatfire:36091条 + gfwlist:1371条 + telegram:14条)
 
 .4.gp
 .7g.tv
@@ -49,6 +49,7 @@
 .35.wtf
 .42l.fr
 .60.com
+.69.com
 .69.run
 .80s.tw
 .89.com
@@ -175,6 +176,7 @@
 .388.com
 .455.fun
 .466.fun
+.476.com
 .479.com
 .512.com
 .540.com
@@ -333,6 +335,7 @@
 .48bet.ws
 .51cg.app
 .51cg.fun
+.51cg.one
 .51xo.xyz
 .51cg1.co
 .52av.one
@@ -402,6 +405,7 @@
 .696f.net
 .696j.net
 .750g.com
+.958b.com
 .985fm.ca
 .999bb.cc
 .0149.com
@@ -503,6 +507,7 @@
 .0car0.com
 .1tvv.live
 .1apps.com
+.1dumb.com
 .1e100.net
 .1fuli.xyz
 .1qqtv.com
@@ -735,6 +740,7 @@
 .333tv.com
 .351hk.com
 .365kk.net
+.366gg.net
 .366zz.net
 .448hk.com
 .490tv.com
@@ -789,6 +795,7 @@
 .0328y.com
 .0698f.com
 .1080.plus
+.1665h.com
 .1665r.com
 .1690z.com
 .1984.city
@@ -1160,6 +1167,7 @@
 .6366kk.com
 .7171hu.com
 .7377cc.com
+.7377dd.com
 .7709aa.com
 .7709kk.com
 .7709ll.com
@@ -1648,6 +1656,7 @@
 .12223vv.com
 .12223ww.com
 .12223yy.com
+.30088hg.com
 .37955tt.com
 .38627c.work
 .66666eee.cc
@@ -1706,6 +1715,7 @@
 .1906999.com
 .1911955.com
 .1952222.com
+.2127388.com
 .2127788.com
 .2220066.com
 .2234234.com
@@ -2441,7 +2451,6 @@
 .avple.tv
 .avxhm.se
 .axiao.tw
-.aa.com.tr
 .af.com.tr
 .ai.studio
 .ap.nic.in
@@ -2813,6 +2822,7 @@
 .apksum.com
 .appagg.com
 .apport.net
+.appple.com
 .appswm.com
 .arabsx.icu
 .arabxn.com
@@ -3243,7 +3253,6 @@
 .ad-maven.com
 .adbounty.com
 .addic7ed.com
-.addtoany.com
 .adfilter.net
 .adme-net.com
 .adsblock.com
@@ -3382,6 +3391,7 @@
 .asmr-100.com
 .asmr-200.com
 .asmr-300.com
+.asmrmoon.com
 .aspenbet.com
 .assembla.com
 .assisass.com
@@ -3814,7 +3824,6 @@
 .abuelabusca.com
 .accelevents.com
 .accorhotels.com
-.accuweather.com
 .aceadvisors.org
 .acekuaimiao.com
 .acekuaimiao.net
@@ -5088,6 +5097,7 @@
 .babefox.com
 .babes34.com
 .badjojo.com
+.badoink.com
 .badxnxx.com
 .baihexs.com
 .baike14.com
@@ -7296,7 +7306,6 @@
 .chinamz.org
 .chinman.net
 .chipapk.com
-.chnfree.com
 .chobani.com
 .chochox.com
 .chrdnet.com
@@ -7657,7 +7666,6 @@
 .cngold.com.cn
 .colife.org.tw
 .comtek.com.ar
-.coolpc.com.tw
 .cosmed.com.tw
 .costco.com.cn
 .cottam.net.au
@@ -7816,6 +7824,7 @@
 .cryptonex.org
 .crystalyx.net
 .cscglobal.com
+.csj2667jt.com
 .csmonitor.com
 .ctinsider.com
 .ctsi-tech.com
@@ -8880,7 +8889,6 @@
 .desc.se
 .desk.im
 .devv.ai
-.diba.io
 .difi.no
 .dify.ai
 .disp.cc
@@ -8946,6 +8954,7 @@
 .dtic.mil
 .duck.com
 .dump.xxx
+.dupr.com
 .dvpn.com
 .dym8.com
 .dynu.com
@@ -10478,6 +10487,7 @@
 .eduvpn.com
 .ee1778.com
 .ee9497.com
+.efacct.com
 .effers.com
 .eggcam.com
 .eic-av.com
@@ -11537,6 +11547,7 @@
 .fxpig.com
 .fxpro.com
 .fxvpn.com
+.fy231.com
 .fy969.com
 .fyhnb.xyz
 .fyt38.com
@@ -12019,6 +12030,7 @@
 .filebase.io
 .filelist.ro
 .findbook.tw
+.firecall.tv
 .firstory.me
 .flexpool.io
 .flibusta.is
@@ -12163,6 +12175,7 @@
 .freealim.com
 .freeddns.com
 .freeddns.org
+.freedoor.vip
 .freeman2.com
 .freemyip.com
 .freenuts.com
@@ -12519,7 +12532,6 @@
 .film2movie.biz
 .filmeporno.xxx
 .filtercams.com
-.finalteens.com
 .findmespot.com
 .finecobank.com
 .finlandvpn.com
@@ -13037,7 +13049,6 @@
 .friendsofshenyun.org
 .frontendfriendly.xyz
 .fullertonmarkets.com
-.futurechinaforum.org
 .fitnessdigital.com.tw
 .forbesadvocate.com.au
 .fundacioncidea.org.ar
@@ -13529,6 +13540,7 @@
 .ganden.org
 .ganges.com
 .garena.com
+.garizo.com
 .gasnor.com
 .gather.com
 .gavick.com
@@ -14061,6 +14073,7 @@
 .greatdns.info
 .galgamezs.net
 .gamefront.net
+.gamejumpy.com
 .gameofwar.com
 .gamepedia.com
 .games24x7.com
@@ -15410,7 +15423,6 @@
 .hoverair.hk
 .humiseal.cn
 .hypothes.is
-.hdwin.idv.tw
 .hi-on.org.tw
 .hkacm.org.hk
 .hkbts.edu.hk
@@ -15556,7 +15568,6 @@
 .hurriyet.com
 .hutianyi.net
 .hwagyesa.org
-.hycgame4.xyz
 .hyoutube.com
 .hypedojo.com
 .hyperapp.fun
@@ -15985,7 +15996,6 @@
 .helloavgirls.com
 .hemingwayapp.com
 .hentai-image.com
-.hentaiathome.net
 .hentaiheroes.com
 .hentaileague.com
 .hentaiqueens.com
@@ -17282,6 +17292,7 @@
 .infinity-info.com
 .infinitysocks.com
 .info-buddhism.com
+.infopertanian.com
 .inforichardlu.com
 .innermongolia.org
 .internetslang.com
@@ -17305,6 +17316,7 @@
 .iclnoticias.com.br
 .insect-mall.idv.tw
 .ivy-biotech.com.tw
+.iamwatchingyou.com
 .igavelauctions.com
 .ihavesmalltits.com
 .illegalwebsite.com
@@ -17330,9 +17342,9 @@
 .israelnoticias.com
 .ilquotidianoweb.it
 .info-buddhismus.de
+.inphenix-system.fr
 .ilhadoprazer.com.br
 .itgirl-repacks.site
-.icpc-chinesepen.org
 .idiomconnection.com
 .illusionfactory.com
 .incredibleindia.org
@@ -17746,6 +17758,7 @@
 .jdb247.net
 .jedana.com
 .jeeyio.com
+.jexjex.com
 .jf2200.com
 .jf2202.com
 .jf2206.com
@@ -18361,7 +18374,6 @@
 .jewelyexchange.com
 .jewishcurrents.org
 .jewishpathways.com
-.jmcomic-muscle.org
 .jmcomic-rajang.vip
 .jonathanturley.org
 .justindianporn.org
@@ -18715,6 +18727,7 @@
 .kmbyun.com
 .kmtusa.org
 .knovel.com
+.knovva.com
 .kohako.com
 .koinim.com
 .kolide.com
@@ -18744,6 +18757,7 @@
 .kaiyuan.de
 .kanichi.jp
 .kanzeon.nl
+.keenora.de
 .khmusic.tw
 .kichiku.tv
 .kinisis.ro
@@ -19234,6 +19248,7 @@
 .lund.se
 .lyit.ie
 .lfy.life
+.l1nk.com
 .laod.org
 .lcms.org
 .lcpd.com
@@ -19300,6 +19315,7 @@
 .liuli.in
 .liuli.pw
 .liuli.se
+.lmuai.ai
 .local.pt
 .logme.in
 .lontv.cc
@@ -19676,7 +19692,6 @@
 .leonardo.ai
 .letsjerk.tv
 .lexpress.fr
-.libredns.gr
 .linepost.hk
 .linkdata.dk
 .litenews.hk
@@ -19690,6 +19705,7 @@
 .losungen.de
 .loupbrun.ca
 .lovecats.tw
+.lucidity.me
 .lumalabs.ai
 .luminati.io
 .luminews.my
@@ -20244,7 +20260,6 @@
 .littleforbig.com
 .livesexcams9.com
 .livingdharma.org
-.livingspaces.com
 .livingstream.com
 .localhussies.com
 .localpresshk.com
@@ -21216,6 +21231,7 @@
 .misskon.com
 .mjhuang.com
 .mkstudy.com
+.mlisdfe.com
 .mm88888.com
 .mmfree2.com
 .mmfree6.com
@@ -21265,6 +21281,7 @@
 .mrstiff.com
 .mrtca88.com
 .mrtweet.com
+.mtsocks.com
 .mudfish.net
 .mulanci.org
 .mullvad.net
@@ -21623,9 +21640,11 @@
 .mgscl771.link
 .mgscl772.link
 .mgscl773.link
+.mgscl774.link
 .mgscl776.link
 .mgscl777.link
 .mgscl778.link
+.mgscl779.link
 .moefuns1.work
 .morphium.info
 .mp3quack.live
@@ -21812,6 +21831,7 @@
 .medialeaks.ru
 .mediaprint.at
 .medisearch.io
+.medyascope.tv
 .meetsummer.cc
 .mentadulce.cl
 .merkur-win.it
@@ -21877,6 +21897,7 @@
 .masterbate.pro
 .matadejonc.cat
 .mathcourse.net
+.mathstodon.xyz
 .mathwallet.org
 .maticvigil.com
 .matthieulc.com
@@ -22017,6 +22038,7 @@
 .moneynet.com.tw
 .mponline.gov.in
 .mandarake.co.jp
+.mediaplus.co.jp
 .manyvoices.news
 .masaladesi.club
 .mediarockz.info
@@ -23090,7 +23112,6 @@
 .night20.icu
 .nimmsis.net
 .nirsoft.net
-.nissigz.com
 .niu8v12.com
 .niu8v13.com
 .niu8v21.com
@@ -23846,6 +23867,7 @@
 .orgs.one
 .orsm.net
 .otzo.com
+.oupy.com
 .ovpn.com
 .ovpn.net
 .oyax.com
@@ -23947,11 +23969,11 @@
 .odrive.com
 .odysee.com
 .ofdltd.com
-.office.com
 .offmp3.com
 .ogaoga.org
 .ohsoft.net
 .oiobbs.com
+.ojibwe.com
 .okcoin.com
 .oklink.com
 .okmiku.com
@@ -24126,6 +24148,7 @@
 .onlyfuns.com
 .onlyjizz.com
 .onlypost.com
+.onrender.com
 .oodaloop.com
 .open-gpt.app
 .openaked.com
@@ -24549,7 +24572,6 @@
 .pin6.com
 .piss.com
 .pkmn.ovh
-.plos.org
 .po2b.com
 .poke.com
 .pomf.cat
@@ -24778,6 +24800,7 @@
 .p52040.com
 .p88809.com
 .pa-sys.com
+.pachub.net
 .paheal.net
 .paimon.moe
 .panono.com
@@ -26521,6 +26544,7 @@
 .quora.fr
 .quran.nu
 .qyule.tv
+.qrtz.club
 .qtum.info
 .qbaby.one
 .qbxs8.com
@@ -27299,6 +27323,7 @@
 .roundonce.com
 .routledge.com
 .royalcams.com
+.rulefloor.com
 .runescape.com
 .runtaiweb.com
 .ruplayers.com
@@ -27704,6 +27729,7 @@
 .rolls-roycemotorcars.com
 .randomignitiondentist.com
 .ravencoinipfs-gateway.com
+.realfinanceblogcenter.com
 .redlandcitybulletin.com.au
 .radio3cadenapatagonia.com.ar
 .restorationbowelsunflower.com
@@ -28047,6 +28073,7 @@
 .sr-71.org
 .srkoo.com
 .srvpn.com
+.ssc28.com
 .sskyn.com
 .sss63.net
 .sssis.com
@@ -29538,7 +29565,6 @@
 .starvpnapp.com
 .staticfile.org
 .statsigapi.net
-.steamgames.com
 .stepmomsxx.com
 .steveeagle.com
 .stheadline.com
@@ -29856,6 +29882,7 @@
 .sensualgirls.org
 .seriespapaya.net
 .servecentral.org
+.sevencorners.com
 .sexcelebrity.net
 .sexdollgenie.com
 .sexfilm4free.com
@@ -31060,6 +31087,7 @@
 .tabsorg.com
 .tagwalk.com
 .taishan.pro
+.talk910.com
 .tamilmv.app
 .tangben.com
 .tantiao.app
@@ -31352,7 +31380,6 @@
 .ten-sura.com
 .tencloud.net
 .teridion.com
-.terocket.com
 .tetrisys.com
 .texthelp.com
 .textspur.net
@@ -31362,6 +31389,7 @@
 .thcgirls.com
 .the1room.com
 .theaggie.org
+.theatoms.com
 .theblaze.com
 .theclymb.com
 .thehindu.com
@@ -31603,6 +31631,7 @@
 .taworship.com
 .tbc-erooh.org
 .tbcollege.org
+.teacherli.org
 .teamdrive.com
 .teamskeet.com
 .teen-girl.net
@@ -31857,6 +31886,7 @@
 .thetatoken.org
 .thetrumpet.com
 .thevoicehk.com
+.theweekend.com
 .thewikihow.com
 .theyoutube.com
 .thisistrue.com
@@ -32350,6 +32380,7 @@
 .tubevideoshd.xxx
 .tuktukpatrol.com
 .turkhackteam.org
+.turkiyetoday.com
 .tutorialedge.net
 .tv360nigeria.com
 .tvplayvideos.com
@@ -34017,6 +34048,7 @@
 .videoixir.net
 .videosurf.com
 .vidshaker.com
+.viettimes.com
 .viewmixed.com
 .vikingvpn.com
 .vinemedia.org
@@ -34517,6 +34549,7 @@
 .wbs.ac.uk
 .wtv.co.nz
 .www.guide
+.www.rocks
 .wall.cash
 .wepn.info
 .wjbk.site
@@ -34546,7 +34579,6 @@
 .wcili.com
 .wdvpn.com
 .wearn.com
-.webex.com
 .weibo.com
 .weidb.com
 .weils.net
@@ -34778,7 +34810,6 @@
 .wcpclub.com
 .wdfiles.com
 .wdly002.com
-.we-know.net
 .web3vpn.xyz
 .webatam.com
 .webbang.net
@@ -34931,7 +34962,6 @@
 .wikizero.com
 .wikpedia.com
 .wikpedia.org
-.willgren.com
 .windsurf.com
 .winterco.org
 .winwin28.net
@@ -35391,6 +35421,7 @@
 .weeklystandard.com
 .weilaitianwang.com
 .whatsyourprice.com
+.whatthefucking.com
 .wheelockslatin.com
 .whispersystems.org
 .whitecoschools.net
@@ -36244,6 +36275,7 @@
 .xxxchinaporn.com
 .xxxvideos247.com
 .xxxvideoszoo.com
+.xyappokll888.com
 .xn--iao3-lw4b.ws
 .xvideos10.blog.br
 .xinlingfamen.info
@@ -36520,6 +36552,7 @@
 .yapang.net
 .yaswdx.com
 .yb111b.com
+.yb1185.com
 .ybbbet.com
 .ycctek.com
 .yd0973.com
@@ -36579,6 +36612,7 @@
 .yy0032.com
 .yy0110.com
 .yyhbet.com
+.yykopy.xyz
 .yzc178.com
 .yzc216.com
 .yzc221.com
@@ -37114,6 +37148,7 @@
 .zuiai.tv
 .zuirt.cc
 .zuqiu.la
+.zlib.life
 .zlib.shop
 .zoog.info
 .z-lib.org
